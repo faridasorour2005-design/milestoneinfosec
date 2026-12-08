@@ -1,0 +1,1738 @@
+{
+ "frameworks": [
+  {
+   "key": "PCI",
+   "name": "PCI DSS",
+   "version": "v4.0.1 (June 2024)",
+   "publisher": "PCI Security Standards Council",
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "note": "Free download after accepting the licence; summaries in this app are our own words."
+  },
+  {
+   "key": "ISO",
+   "name": "ISO/IEC 27001",
+   "version": "2022",
+   "publisher": "ISO / IEC",
+   "url": "https://www.iso.org/standard/27001",
+   "note": "Paid standard; control numbers and titles shown, summaries in our own words."
+  },
+  {
+   "key": "CSF",
+   "name": "NIST Cybersecurity Framework",
+   "version": "2.0 (NIST CSWP 29, February 2024)",
+   "publisher": "NIST",
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "note": "Public domain; subcategory text shown word for word in English."
+  },
+  {
+   "key": "SWIFT",
+   "name": "SWIFT Customer Security Controls Framework (CSCF)",
+   "version": "v2026",
+   "publisher": "Swift",
+   "url": "https://www.swift.com/myswift/customer-security-programme-csp/security-controls",
+   "note": "Full control text requires a Swift login; public overview linked, summaries in our own words."
+  }
+ ],
+ "domains": [
+  {
+   "key": "gov",
+   "icon": "🏛️",
+   "en": "Governance, Risk & Awareness",
+   "ar": "الحوكمة وإدارة المخاطر والتوعية"
+  },
+  {
+   "key": "iam",
+   "icon": "🔐",
+   "en": "Access Control & Identity Management",
+   "ar": "التحكم في الوصول وإدارة الهويات"
+  },
+  {
+   "key": "net",
+   "icon": "🌐",
+   "en": "Network & Infrastructure Security",
+   "ar": "أمن الشبكات والبنية التحتية"
+  },
+  {
+   "key": "avm",
+   "icon": "🛠️",
+   "en": "Asset & Vulnerability Management",
+   "ar": "إدارة الأصول والثغرات"
+  },
+  {
+   "key": "dpe",
+   "icon": "🗝️",
+   "en": "Data Protection & Encryption",
+   "ar": "حماية البيانات والتشفير"
+  },
+  {
+   "key": "log",
+   "icon": "📈",
+   "en": "Logging, Monitoring & Detection",
+   "ar": "التسجيل والمراقبة والكشف"
+  },
+  {
+   "key": "irb",
+   "icon": "🚨",
+   "en": "Incident Response & Business Continuity",
+   "ar": "الاستجابة للحوادث واستمرارية الأعمال"
+  },
+  {
+   "key": "vsc",
+   "icon": "🤝",
+   "en": "Vendor & Supply Chain Risk",
+   "ar": "مخاطر الموردين وسلسلة التوريد"
+  }
+ ],
+ "controls": {
+  "CSF:DE.AE-02": {
+   "framework": "NIST CSF 2.0",
+   "control_id": "NIST CSF DE.AE-02",
+   "control_title": "DETECT function, subcategory DE.AE-02",
+   "summary_en": "Potentially adverse events are analyzed to better understand associated activities",
+   "summary_ar": "تُحلَّل الأحداث التي قد تكون ضارة لفهم الأنشطة المرتبطة بها بشكل أفضل.",
+   "verbatim": true,
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core"
+  },
+  "CSF:DE.AE-03": {
+   "framework": "NIST CSF 2.0",
+   "control_id": "NIST CSF DE.AE-03",
+   "control_title": "DETECT function, subcategory DE.AE-03",
+   "summary_en": "Information is correlated from multiple sources",
+   "summary_ar": "تُربط المعلومات من مصادر متعددة.",
+   "verbatim": true,
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core"
+  },
+  "CSF:DE.CM-01": {
+   "framework": "NIST CSF 2.0",
+   "control_id": "NIST CSF DE.CM-01",
+   "control_title": "DETECT function, subcategory DE.CM-01",
+   "summary_en": "Networks and network services are monitored to find potentially adverse events",
+   "summary_ar": "تُراقب الشبكات وخدماتها لاكتشاف الأحداث التي قد تكون ضارة.",
+   "verbatim": true,
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core"
+  },
+  "CSF:DE.CM-09": {
+   "framework": "NIST CSF 2.0",
+   "control_id": "NIST CSF DE.CM-09",
+   "control_title": "DETECT function, subcategory DE.CM-09",
+   "summary_en": "Computing hardware and software, runtime environments, and their data are monitored to find potentially adverse events",
+   "summary_ar": "تُراقب الأجهزة والبرمجيات وبيئات التشغيل وبياناتها لاكتشاف الأحداث التي قد تكون ضارة.",
+   "verbatim": true,
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core"
+  },
+  "CSF:GV.PO-01": {
+   "framework": "NIST CSF 2.0",
+   "control_id": "NIST CSF GV.PO-01",
+   "control_title": "GOVERN function, subcategory GV.PO-01",
+   "summary_en": "Policy for managing cybersecurity risks is established based on organizational context, cybersecurity strategy, and priorities and is communicated and enforced",
+   "summary_ar": "توضع سياسة لإدارة مخاطر الأمن السيبراني بناءً على سياق المؤسسة واستراتيجيتها وأولوياتها، وتُعمَّم ويُلزَم بها.",
+   "verbatim": true,
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core"
+  },
+  "CSF:GV.RM-02": {
+   "framework": "NIST CSF 2.0",
+   "control_id": "NIST CSF GV.RM-02",
+   "control_title": "GOVERN function, subcategory GV.RM-02",
+   "summary_en": "Risk appetite and risk tolerance statements are established, communicated, and maintained",
+   "summary_ar": "توضع بيانات شهية المخاطر وتحمّلها وتُعمَّم ويُحافَظ عليها.",
+   "verbatim": true,
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core"
+  },
+  "CSF:GV.RR-02": {
+   "framework": "NIST CSF 2.0",
+   "control_id": "NIST CSF GV.RR-02",
+   "control_title": "GOVERN function, subcategory GV.RR-02",
+   "summary_en": "Roles, responsibilities, and authorities related to cybersecurity risk management are established, communicated, understood, and enforced",
+   "summary_ar": "تُحدَّد الأدوار والمسؤوليات والصلاحيات المتعلقة بإدارة مخاطر الأمن السيبراني وتُعمَّم وتُفهم ويُلزَم بها.",
+   "verbatim": true,
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core"
+  },
+  "CSF:GV.SC-04": {
+   "framework": "NIST CSF 2.0",
+   "control_id": "NIST CSF GV.SC-04",
+   "control_title": "GOVERN function, subcategory GV.SC-04",
+   "summary_en": "Suppliers are known and prioritized by criticality",
+   "summary_ar": "الموردون معروفون ومرتبون حسب أهميتهم.",
+   "verbatim": true,
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core"
+  },
+  "CSF:GV.SC-05": {
+   "framework": "NIST CSF 2.0",
+   "control_id": "NIST CSF GV.SC-05",
+   "control_title": "GOVERN function, subcategory GV.SC-05",
+   "summary_en": "Requirements to address cybersecurity risks in supply chains are established, prioritized, and integrated into contracts and other types of agreements with suppliers and other relevant third parties",
+   "summary_ar": "توضع متطلبات معالجة مخاطر الأمن السيبراني في سلاسل التوريد وتُرتب حسب الأولوية وتُدمج في العقود والاتفاقيات مع الموردين والأطراف الخارجية.",
+   "verbatim": true,
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core"
+  },
+  "CSF:GV.SC-06": {
+   "framework": "NIST CSF 2.0",
+   "control_id": "NIST CSF GV.SC-06",
+   "control_title": "GOVERN function, subcategory GV.SC-06",
+   "summary_en": "Planning and due diligence are performed to reduce risks before entering into formal supplier or other third-party relationships",
+   "summary_ar": "يُجرى التخطيط والفحص النافي للجهالة لتقليل المخاطر قبل الدخول في علاقات رسمية مع الموردين أو الأطراف الخارجية.",
+   "verbatim": true,
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core"
+  },
+  "CSF:GV.SC-07": {
+   "framework": "NIST CSF 2.0",
+   "control_id": "NIST CSF GV.SC-07",
+   "control_title": "GOVERN function, subcategory GV.SC-07",
+   "summary_en": "The risks posed by a supplier, their products and services, and other third parties are understood, recorded, prioritized, assessed, responded to, and monitored over the course of the relationship",
+   "summary_ar": "تُفهم المخاطر التي يشكلها المورد ومنتجاته وخدماته والأطراف الخارجية الأخرى وتُسجَّل وتُرتب وتُقيَّم ويُستجاب لها وتُراقب طوال فترة العلاقة.",
+   "verbatim": true,
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core"
+  },
+  "CSF:ID.AM-01": {
+   "framework": "NIST CSF 2.0",
+   "control_id": "NIST CSF ID.AM-01",
+   "control_title": "IDENTIFY function, subcategory ID.AM-01",
+   "summary_en": "Inventories of hardware managed by the organization are maintained",
+   "summary_ar": "يُحافَظ على جرد الأجهزة التي تديرها المؤسسة.",
+   "verbatim": true,
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core"
+  },
+  "CSF:ID.AM-02": {
+   "framework": "NIST CSF 2.0",
+   "control_id": "NIST CSF ID.AM-02",
+   "control_title": "IDENTIFY function, subcategory ID.AM-02",
+   "summary_en": "Inventories of software, services, and systems managed by the organization are maintained",
+   "summary_ar": "يُحافَظ على جرد البرمجيات والخدمات والأنظمة التي تديرها المؤسسة.",
+   "verbatim": true,
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core"
+  },
+  "CSF:ID.AM-05": {
+   "framework": "NIST CSF 2.0",
+   "control_id": "NIST CSF ID.AM-05",
+   "control_title": "IDENTIFY function, subcategory ID.AM-05",
+   "summary_en": "Assets are prioritized based on classification, criticality, resources, and impact on the mission",
+   "summary_ar": "تُرتب الأصول حسب التصنيف والأهمية والموارد والأثر على رسالة المؤسسة.",
+   "verbatim": true,
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core"
+  },
+  "CSF:ID.AM-07": {
+   "framework": "NIST CSF 2.0",
+   "control_id": "NIST CSF ID.AM-07",
+   "control_title": "IDENTIFY function, subcategory ID.AM-07",
+   "summary_en": "Inventories of data and corresponding metadata for designated data types are maintained",
+   "summary_ar": "يُحافَظ على جرد للبيانات والبيانات الوصفية المرتبطة بها لأنواع البيانات المحددة.",
+   "verbatim": true,
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core"
+  },
+  "CSF:ID.IM-02": {
+   "framework": "NIST CSF 2.0",
+   "control_id": "NIST CSF ID.IM-02",
+   "control_title": "IDENTIFY function, subcategory ID.IM-02",
+   "summary_en": "Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",
+   "summary_ar": "تُحدَّد التحسينات من الاختبارات والتمارين الأمنية، بما فيها ما يُنفَّذ بالتنسيق مع الموردين والأطراف الخارجية المعنية.",
+   "verbatim": true,
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core"
+  },
+  "CSF:ID.IM-04": {
+   "framework": "NIST CSF 2.0",
+   "control_id": "NIST CSF ID.IM-04",
+   "control_title": "IDENTIFY function, subcategory ID.IM-04",
+   "summary_en": "Incident response plans and other cybersecurity plans that affect operations are established, communicated, maintained, and improved",
+   "summary_ar": "توضع خطط الاستجابة للحوادث وخطط الأمن السيبراني الأخرى المؤثرة على العمليات وتُعمَّم ويُحافَظ عليها وتُحسَّن.",
+   "verbatim": true,
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core"
+  },
+  "CSF:ID.RA-01": {
+   "framework": "NIST CSF 2.0",
+   "control_id": "NIST CSF ID.RA-01",
+   "control_title": "IDENTIFY function, subcategory ID.RA-01",
+   "summary_en": "Vulnerabilities in assets are identified, validated, and recorded",
+   "summary_ar": "تُحدَّد الثغرات في الأصول ويُتحقق منها وتُسجَّل.",
+   "verbatim": true,
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core"
+  },
+  "CSF:ID.RA-05": {
+   "framework": "NIST CSF 2.0",
+   "control_id": "NIST CSF ID.RA-05",
+   "control_title": "IDENTIFY function, subcategory ID.RA-05",
+   "summary_en": "Threats, vulnerabilities, likelihoods, and impacts are used to understand inherent risk and inform risk response prioritization",
+   "summary_ar": "تُستخدم التهديدات والثغرات والاحتمالات والآثار لفهم المخاطر الكامنة وتحديد أولويات الاستجابة لها.",
+   "verbatim": true,
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core"
+  },
+  "CSF:PR.AA-01": {
+   "framework": "NIST CSF 2.0",
+   "control_id": "NIST CSF PR.AA-01",
+   "control_title": "PROTECT function, subcategory PR.AA-01",
+   "summary_en": "Identities and credentials for authorized users, services, and hardware are managed by the organization",
+   "summary_ar": "تدير المؤسسة هويات وبيانات اعتماد المستخدمين والخدمات والأجهزة المصرح لها.",
+   "verbatim": true,
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core"
+  },
+  "CSF:PR.AA-03": {
+   "framework": "NIST CSF 2.0",
+   "control_id": "NIST CSF PR.AA-03",
+   "control_title": "PROTECT function, subcategory PR.AA-03",
+   "summary_en": "Users, services, and hardware are authenticated",
+   "summary_ar": "تتم مصادقة المستخدمين والخدمات والأجهزة.",
+   "verbatim": true,
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core"
+  },
+  "CSF:PR.AA-05": {
+   "framework": "NIST CSF 2.0",
+   "control_id": "NIST CSF PR.AA-05",
+   "control_title": "PROTECT function, subcategory PR.AA-05",
+   "summary_en": "Access permissions, entitlements, and authorizations are defined in a policy, managed, enforced, and reviewed, and incorporate the principles of least privilege and separation of duties",
+   "summary_ar": "تُحدَّد أذونات وصلاحيات الوصول في سياسة وتُدار ويُلزَم بها وتُراجع، وتتضمن مبدأي الحد الأدنى من الصلاحيات والفصل بين المهام.",
+   "verbatim": true,
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core"
+  },
+  "CSF:PR.AA-06": {
+   "framework": "NIST CSF 2.0",
+   "control_id": "NIST CSF PR.AA-06",
+   "control_title": "PROTECT function, subcategory PR.AA-06",
+   "summary_en": "Physical access to assets is managed, monitored, and enforced commensurate with risk",
+   "summary_ar": "يُدار الوصول المادي إلى الأصول ويُراقب ويُفرض بما يتناسب مع المخاطر.",
+   "verbatim": true,
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core"
+  },
+  "CSF:PR.AT-01": {
+   "framework": "NIST CSF 2.0",
+   "control_id": "NIST CSF PR.AT-01",
+   "control_title": "PROTECT function, subcategory PR.AT-01",
+   "summary_en": "Personnel are provided with awareness and training so that they possess the knowledge and skills to perform general tasks with cybersecurity risks in mind",
+   "summary_ar": "يتلقى الموظفون التوعية والتدريب ليمتلكوا المعرفة والمهارات اللازمة لأداء مهامهم مع مراعاة مخاطر الأمن السيبراني.",
+   "verbatim": true,
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core"
+  },
+  "CSF:PR.DS-01": {
+   "framework": "NIST CSF 2.0",
+   "control_id": "NIST CSF PR.DS-01",
+   "control_title": "PROTECT function, subcategory PR.DS-01",
+   "summary_en": "The confidentiality, integrity, and availability of data-at-rest are protected",
+   "summary_ar": "تُحمى سرية البيانات المخزنة وسلامتها وتوافرها.",
+   "verbatim": true,
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core"
+  },
+  "CSF:PR.DS-02": {
+   "framework": "NIST CSF 2.0",
+   "control_id": "NIST CSF PR.DS-02",
+   "control_title": "PROTECT function, subcategory PR.DS-02",
+   "summary_en": "The confidentiality, integrity, and availability of data-in-transit are protected",
+   "summary_ar": "تُحمى سرية البيانات أثناء النقل وسلامتها وتوافرها.",
+   "verbatim": true,
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core"
+  },
+  "CSF:PR.DS-11": {
+   "framework": "NIST CSF 2.0",
+   "control_id": "NIST CSF PR.DS-11",
+   "control_title": "PROTECT function, subcategory PR.DS-11",
+   "summary_en": "Backups of data are created, protected, maintained, and tested",
+   "summary_ar": "تُنشأ نسخ احتياطية من البيانات وتُحمى ويُحافَظ عليها وتُختبر.",
+   "verbatim": true,
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core"
+  },
+  "CSF:PR.IR-01": {
+   "framework": "NIST CSF 2.0",
+   "control_id": "NIST CSF PR.IR-01",
+   "control_title": "PROTECT function, subcategory PR.IR-01",
+   "summary_en": "Networks and environments are protected from unauthorized logical access and usage",
+   "summary_ar": "تُحمى الشبكات والبيئات من الوصول والاستخدام المنطقي غير المصرح به.",
+   "verbatim": true,
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core"
+  },
+  "CSF:PR.IR-03": {
+   "framework": "NIST CSF 2.0",
+   "control_id": "NIST CSF PR.IR-03",
+   "control_title": "PROTECT function, subcategory PR.IR-03",
+   "summary_en": "Mechanisms are implemented to achieve resilience requirements in normal and adverse situations",
+   "summary_ar": "تُطبَّق آليات لتحقيق متطلبات المرونة في الظروف العادية والمعاكسة.",
+   "verbatim": true,
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core"
+  },
+  "CSF:PR.PS-01": {
+   "framework": "NIST CSF 2.0",
+   "control_id": "NIST CSF PR.PS-01",
+   "control_title": "PROTECT function, subcategory PR.PS-01",
+   "summary_en": "Configuration management practices are established and applied",
+   "summary_ar": "توضع ممارسات إدارة التهيئة وتُطبَّق.",
+   "verbatim": true,
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core"
+  },
+  "CSF:PR.PS-02": {
+   "framework": "NIST CSF 2.0",
+   "control_id": "NIST CSF PR.PS-02",
+   "control_title": "PROTECT function, subcategory PR.PS-02",
+   "summary_en": "Software is maintained, replaced, and removed commensurate with risk",
+   "summary_ar": "تُصان البرمجيات وتُستبدل وتُزال بما يتناسب مع المخاطر.",
+   "verbatim": true,
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core"
+  },
+  "CSF:PR.PS-04": {
+   "framework": "NIST CSF 2.0",
+   "control_id": "NIST CSF PR.PS-04",
+   "control_title": "PROTECT function, subcategory PR.PS-04",
+   "summary_en": "Log records are generated and made available for continuous monitoring",
+   "summary_ar": "تُنشأ السجلات وتُتاح للمراقبة المستمرة.",
+   "verbatim": true,
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core"
+  },
+  "CSF:PR.PS-06": {
+   "framework": "NIST CSF 2.0",
+   "control_id": "NIST CSF PR.PS-06",
+   "control_title": "PROTECT function, subcategory PR.PS-06",
+   "summary_en": "Secure software development practices are integrated, and their performance is monitored throughout the software development life cycle",
+   "summary_ar": "تُدمج ممارسات التطوير الآمن للبرمجيات ويُراقب أداؤها طوال دورة حياة التطوير.",
+   "verbatim": true,
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core"
+  },
+  "CSF:RC.RP-01": {
+   "framework": "NIST CSF 2.0",
+   "control_id": "NIST CSF RC.RP-01",
+   "control_title": "RECOVER function, subcategory RC.RP-01",
+   "summary_en": "The recovery portion of the incident response plan is executed once initiated from the incident response process",
+   "summary_ar": "يُنفَّذ الجزء الخاص بالتعافي من خطة الاستجابة للحوادث بمجرد بدئه من عملية الاستجابة.",
+   "verbatim": true,
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core"
+  },
+  "CSF:RC.RP-03": {
+   "framework": "NIST CSF 2.0",
+   "control_id": "NIST CSF RC.RP-03",
+   "control_title": "RECOVER function, subcategory RC.RP-03",
+   "summary_en": "The integrity of backups and other restoration assets is verified before using them for restoration",
+   "summary_ar": "يُتحقق من سلامة النسخ الاحتياطية وأصول الاستعادة الأخرى قبل استخدامها في الاستعادة.",
+   "verbatim": true,
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core"
+  },
+  "CSF:RS.CO-02": {
+   "framework": "NIST CSF 2.0",
+   "control_id": "NIST CSF RS.CO-02",
+   "control_title": "RESPOND function, subcategory RS.CO-02",
+   "summary_en": "Internal and external stakeholders are notified of incidents",
+   "summary_ar": "يُخطَر أصحاب المصلحة الداخليون والخارجيون بالحوادث.",
+   "verbatim": true,
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core"
+  },
+  "CSF:RS.CO-03": {
+   "framework": "NIST CSF 2.0",
+   "control_id": "NIST CSF RS.CO-03",
+   "control_title": "RESPOND function, subcategory RS.CO-03",
+   "summary_en": "Information is shared with designated internal and external stakeholders",
+   "summary_ar": "تُشارَك المعلومات مع أصحاب المصلحة الداخليين والخارجيين المحددين.",
+   "verbatim": true,
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core"
+  },
+  "CSF:RS.MA-01": {
+   "framework": "NIST CSF 2.0",
+   "control_id": "NIST CSF RS.MA-01",
+   "control_title": "RESPOND function, subcategory RS.MA-01",
+   "summary_en": "The incident response plan is executed in coordination with relevant third parties once an incident is declared",
+   "summary_ar": "تُنفَّذ خطة الاستجابة للحوادث بالتنسيق مع الأطراف الخارجية المعنية بمجرد إعلان الحادث.",
+   "verbatim": true,
+   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
+   "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core"
+  },
+  "ISO:A.5.1": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.5.1",
+   "control_title": "Policies for information security",
+   "summary_en": "Management approves a security policy and topic-specific policies, which are published, communicated, acknowledged and reviewed at planned intervals.",
+   "summary_ar": "تعتمد الإدارة سياسة أمنية وسياسات تفصيلية تُنشر وتُعمَّم ويُقَر بها وتُراجع على فترات مخططة.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.1"
+  },
+  "ISO:A.5.12": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.5.12",
+   "control_title": "Classification of information",
+   "summary_en": "Information is classified according to its security needs.",
+   "summary_ar": "تُصنَّف المعلومات وفق احتياجاتها الأمنية.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.12"
+  },
+  "ISO:A.5.13": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.5.13",
+   "control_title": "Labelling of information",
+   "summary_en": "Procedures label information in line with the classification scheme.",
+   "summary_ar": "توجد إجراءات لوسم المعلومات بما يتوافق مع نظام التصنيف.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.13"
+  },
+  "ISO:A.5.14": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.5.14",
+   "control_title": "Information transfer",
+   "summary_en": "Rules, procedures or agreements protect information transferred inside the organisation and with external parties.",
+   "summary_ar": "توجد قواعد أو إجراءات أو اتفاقيات لحماية المعلومات المنقولة داخل المؤسسة ومع الأطراف الخارجية.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.14"
+  },
+  "ISO:A.5.15": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.5.15",
+   "control_title": "Access control",
+   "summary_en": "Rules for physical and logical access are set and applied based on business and security requirements.",
+   "summary_ar": "توضع قواعد للوصول المادي والمنطقي وتُطبَّق بناءً على متطلبات العمل والأمن.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.15"
+  },
+  "ISO:A.5.16": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.5.16",
+   "control_title": "Identity management",
+   "summary_en": "The full life cycle of identities is managed.",
+   "summary_ar": "تُدار دورة حياة الهويات بالكامل.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.16"
+  },
+  "ISO:A.5.17": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.5.17",
+   "control_title": "Authentication information",
+   "summary_en": "Allocation and management of authentication information such as passwords is controlled.",
+   "summary_ar": "يُضبط تخصيص وإدارة معلومات المصادقة مثل كلمات المرور.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.17"
+  },
+  "ISO:A.5.18": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.5.18",
+   "control_title": "Access rights",
+   "summary_en": "Access rights are granted, reviewed, changed and removed in line with the access-control policy.",
+   "summary_ar": "تُمنح صلاحيات الوصول وتُراجع وتُعدَّل وتُلغى وفق سياسة التحكم في الوصول.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.18"
+  },
+  "ISO:A.5.19": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.5.19",
+   "control_title": "Information security in supplier relationships",
+   "summary_en": "Processes manage the security risks of using suppliers' products and services.",
+   "summary_ar": "توجد عمليات لإدارة المخاطر الأمنية الناتجة عن استخدام منتجات الموردين وخدماتهم.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.19"
+  },
+  "ISO:A.5.2": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.5.2",
+   "control_title": "Information security roles and responsibilities",
+   "summary_en": "Security roles and responsibilities are defined and allocated.",
+   "summary_ar": "تُحدَّد أدوار ومسؤوليات أمن المعلومات وتُوزَّع.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.2"
+  },
+  "ISO:A.5.20": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.5.20",
+   "control_title": "Addressing information security within supplier agreements",
+   "summary_en": "Security requirements are agreed with each supplier according to the relationship.",
+   "summary_ar": "يُتفق مع كل مورد على المتطلبات الأمنية بحسب طبيعة العلاقة.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.20"
+  },
+  "ISO:A.5.22": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.5.22",
+   "control_title": "Monitoring, review and change management of supplier services",
+   "summary_en": "Supplier security practices and service delivery are regularly monitored, reviewed and evaluated, and changes managed.",
+   "summary_ar": "تُراقب الممارسات الأمنية للموردين وتقديمهم للخدمة وتُراجع وتُقيَّم بانتظام، وتُدار التغييرات.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.22"
+  },
+  "ISO:A.5.24": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.5.24",
+   "control_title": "Information security incident management planning and preparation",
+   "summary_en": "Incident management processes, roles and responsibilities are planned and communicated.",
+   "summary_ar": "تُخطَّط عمليات إدارة الحوادث وأدوارها ومسؤولياتها وتُعمَّم.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.24"
+  },
+  "ISO:A.5.26": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.5.26",
+   "control_title": "Response to information security incidents",
+   "summary_en": "Incidents are handled according to documented procedures.",
+   "summary_ar": "يُتعامل مع الحوادث وفق إجراءات موثقة.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.26"
+  },
+  "ISO:A.5.27": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.5.27",
+   "control_title": "Learning from information security incidents",
+   "summary_en": "Lessons from incidents are used to strengthen controls.",
+   "summary_ar": "تُستخدم الدروس المستفادة من الحوادث لتعزيز الضوابط.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.27"
+  },
+  "ISO:A.5.29": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.5.29",
+   "control_title": "Information security during disruption",
+   "summary_en": "The organisation plans how to keep security at the right level during disruption.",
+   "summary_ar": "تخطط المؤسسة للحفاظ على المستوى المناسب من الأمن أثناء الاضطرابات.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.29"
+  },
+  "ISO:A.5.3": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.5.3",
+   "control_title": "Segregation of duties",
+   "summary_en": "Conflicting duties and areas of responsibility are separated.",
+   "summary_ar": "يُفصل بين المهام ومجالات المسؤولية المتعارضة.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.3"
+  },
+  "ISO:A.5.30": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.5.30",
+   "control_title": "ICT readiness for business continuity",
+   "summary_en": "ICT readiness is planned, implemented, maintained and tested against continuity objectives.",
+   "summary_ar": "تُخطَّط جاهزية تقنية المعلومات والاتصالات لاستمرارية الأعمال وتُنفَّذ وتُحافَظ عليها وتُختبر.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.30"
+  },
+  "ISO:A.5.31": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.5.31",
+   "control_title": "Legal, statutory, regulatory and contractual requirements",
+   "summary_en": "Relevant legal, regulatory and contractual security requirements are identified, documented and kept current.",
+   "summary_ar": "تُحدَّد المتطلبات الأمنية القانونية والتنظيمية والتعاقدية ذات الصلة وتُوثَّق وتُحدَّث.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.31"
+  },
+  "ISO:A.5.9": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.5.9",
+   "control_title": "Inventory of information and other associated assets",
+   "summary_en": "An inventory of information and related assets, with owners, is built and maintained.",
+   "summary_ar": "يُعَد جرد للمعلومات والأصول المرتبطة بها مع تحديد مالكيها ويُحافَظ عليه.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.9"
+  },
+  "ISO:A.6.3": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.6.3",
+   "control_title": "Information security awareness, education and training",
+   "summary_en": "Staff receive appropriate awareness, education and training, with regular updates.",
+   "summary_ar": "يتلقى الموظفون التوعية والتعليم والتدريب المناسب مع تحديثات منتظمة.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 6.3"
+  },
+  "ISO:A.6.8": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.6.8",
+   "control_title": "Information security event reporting",
+   "summary_en": "Staff have a way to report observed or suspected security events promptly through appropriate channels.",
+   "summary_ar": "تتوفر للموظفين وسيلة للإبلاغ السريع عن الأحداث الأمنية الملحوظة أو المشتبه بها عبر القنوات المناسبة.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 6.8"
+  },
+  "ISO:A.7.1": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.7.1",
+   "control_title": "Physical security perimeters",
+   "summary_en": "Security perimeters protect areas holding information and assets.",
+   "summary_ar": "تحمي المحيطات الأمنية المناطق التي تضم المعلومات والأصول.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 7.1"
+  },
+  "ISO:A.7.2": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.7.2",
+   "control_title": "Physical entry",
+   "summary_en": "Secure areas are protected by entry controls.",
+   "summary_ar": "تُحمى المناطق الآمنة بضوابط للدخول.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 7.2"
+  },
+  "ISO:A.7.4": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.7.4",
+   "control_title": "Physical security monitoring",
+   "summary_en": "Premises are continuously monitored for unauthorised physical access.",
+   "summary_ar": "تُراقب المباني باستمرار لرصد الوصول المادي غير المصرح به.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 7.4"
+  },
+  "ISO:A.8.10": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.8.10",
+   "control_title": "Information deletion",
+   "summary_en": "Information is deleted when it is no longer required.",
+   "summary_ar": "تُحذف المعلومات عند انتهاء الحاجة إليها.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.10"
+  },
+  "ISO:A.8.11": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.8.11",
+   "control_title": "Data masking",
+   "summary_en": "Data masking is used according to access-control policy and business needs.",
+   "summary_ar": "يُستخدم تقنيع البيانات وفق سياسة التحكم في الوصول واحتياجات العمل.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.11"
+  },
+  "ISO:A.8.12": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.8.12",
+   "control_title": "Data leakage prevention",
+   "summary_en": "Measures prevent leakage of sensitive information from systems, networks and devices.",
+   "summary_ar": "تُطبَّق تدابير لمنع تسرب المعلومات الحساسة من الأنظمة والشبكات والأجهزة.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.12"
+  },
+  "ISO:A.8.13": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.8.13",
+   "control_title": "Information backup",
+   "summary_en": "Backups of information, software and systems are kept and regularly tested.",
+   "summary_ar": "يُحتفظ بنسخ احتياطية من المعلومات والبرمجيات والأنظمة وتُختبر بانتظام.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.13"
+  },
+  "ISO:A.8.15": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.8.15",
+   "control_title": "Logging",
+   "summary_en": "Logs of activities, exceptions and events are produced, stored, protected and analysed.",
+   "summary_ar": "تُنتج سجلات الأنشطة والاستثناءات والأحداث وتُخزَّن وتُحمى وتُحلَّل.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.15"
+  },
+  "ISO:A.8.16": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.8.16",
+   "control_title": "Monitoring activities",
+   "summary_en": "Networks, systems and applications are monitored for anomalous behaviour.",
+   "summary_ar": "تُراقب الشبكات والأنظمة والتطبيقات لرصد السلوك غير الطبيعي.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.16"
+  },
+  "ISO:A.8.17": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.8.17",
+   "control_title": "Clock synchronization",
+   "summary_en": "System clocks are synchronised to approved time sources.",
+   "summary_ar": "تُزامَن ساعات الأنظمة مع مصادر وقت معتمدة.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.17"
+  },
+  "ISO:A.8.2": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.8.2",
+   "control_title": "Privileged access rights",
+   "summary_en": "Allocation and use of privileged access rights are restricted and managed.",
+   "summary_ar": "يُقيَّد تخصيص الصلاحيات المميزة واستخدامها ويُدار.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.2"
+  },
+  "ISO:A.8.20": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.8.20",
+   "control_title": "Networks security",
+   "summary_en": "Networks and network devices are secured, managed and controlled.",
+   "summary_ar": "تُؤمَّن الشبكات وأجهزتها وتُدار ويُتحكَّم فيها.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.20"
+  },
+  "ISO:A.8.22": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.8.22",
+   "control_title": "Segregation of networks",
+   "summary_en": "Groups of services, users and systems are separated within the network.",
+   "summary_ar": "يُفصل بين مجموعات الخدمات والمستخدمين والأنظمة داخل الشبكة.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.22"
+  },
+  "ISO:A.8.24": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.8.24",
+   "control_title": "Use of cryptography",
+   "summary_en": "Rules for using cryptography, including key management, are defined and applied.",
+   "summary_ar": "تُحدَّد قواعد استخدام التشفير، بما في ذلك إدارة المفاتيح، وتُطبَّق.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.24"
+  },
+  "ISO:A.8.25": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.8.25",
+   "control_title": "Secure development life cycle",
+   "summary_en": "Rules for secure development of software and systems are set and applied.",
+   "summary_ar": "توضع قواعد للتطوير الآمن للبرمجيات والأنظمة وتُطبَّق.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.25"
+  },
+  "ISO:A.8.26": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.8.26",
+   "control_title": "Application security requirements",
+   "summary_en": "Security requirements are identified and approved when developing or acquiring applications.",
+   "summary_ar": "تُحدَّد المتطلبات الأمنية وتُعتمد عند تطوير التطبيقات أو اقتنائها.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.26"
+  },
+  "ISO:A.8.28": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.8.28",
+   "control_title": "Secure coding",
+   "summary_en": "Secure coding principles are applied to software development.",
+   "summary_ar": "تُطبَّق مبادئ البرمجة الآمنة في تطوير البرمجيات.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.28"
+  },
+  "ISO:A.8.3": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.8.3",
+   "control_title": "Information access restriction",
+   "summary_en": "Access to information is restricted according to the access-control policy.",
+   "summary_ar": "يُقيَّد الوصول إلى المعلومات وفق سياسة التحكم في الوصول.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.3"
+  },
+  "ISO:A.8.32": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.8.32",
+   "control_title": "Change management",
+   "summary_en": "Changes to information processing facilities and systems follow change-management procedures.",
+   "summary_ar": "تخضع التغييرات على مرافق وأنظمة معالجة المعلومات لإجراءات إدارة التغيير.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.32"
+  },
+  "ISO:A.8.5": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.8.5",
+   "control_title": "Secure authentication",
+   "summary_en": "Secure authentication technologies and procedures are implemented.",
+   "summary_ar": "تُطبَّق تقنيات وإجراءات مصادقة آمنة.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.5"
+  },
+  "ISO:A.8.7": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.8.7",
+   "control_title": "Protection against malware",
+   "summary_en": "Malware protection is implemented and backed by user awareness.",
+   "summary_ar": "تُطبَّق الحماية من البرمجيات الخبيثة مدعومة بتوعية المستخدمين.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.7"
+  },
+  "ISO:A.8.8": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.8.8",
+   "control_title": "Management of technical vulnerabilities",
+   "summary_en": "Information on technical vulnerabilities is obtained, exposure evaluated and action taken.",
+   "summary_ar": "تُجمع المعلومات عن الثغرات التقنية ويُقيَّم مدى التعرض لها وتُتخذ الإجراءات اللازمة.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.8"
+  },
+  "ISO:A.8.9": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 A.8.9",
+   "control_title": "Configuration management",
+   "summary_en": "Security configurations of hardware, software, services and networks are set, documented, monitored and reviewed.",
+   "summary_ar": "تُحدَّد التهيئات الأمنية للأجهزة والبرمجيات والخدمات والشبكات وتُوثَّق وتُراقب وتُراجع.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.9"
+  },
+  "ISO:Clause 6.1.2": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 Clause 6.1.2",
+   "control_title": "Information security risk assessment",
+   "summary_en": "The organisation defines a risk assessment process with acceptance criteria, identifies risks and risk owners, and analyses and evaluates them.",
+   "summary_ar": "تحدد المؤسسة عملية لتقييم المخاطر بمعايير للقبول، وتحدد المخاطر ومالكيها، وتحللها وتقيّمها.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Clause 6.1.2"
+  },
+  "ISO:Clause 8.2": {
+   "framework": "ISO/IEC 27001:2022",
+   "control_id": "ISO 27001 Clause 8.2",
+   "control_title": "Information security risk assessment (operation)",
+   "summary_en": "Risk assessments are performed at planned intervals and when significant changes occur, and results are documented.",
+   "summary_ar": "تُجرى تقييمات المخاطر على فترات مخططة وعند حدوث تغييرات كبيرة، وتُوثَّق النتائج.",
+   "verbatim": false,
+   "url": "https://www.iso.org/standard/27001",
+   "where": "ISO/IEC 27001:2022, Clause 8.2"
+  },
+  "PCI:1.2.1": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 1.2.1",
+   "control_title": "Requirement 1: Install and Maintain Network Security Controls",
+   "summary_en": "Configuration standards for network security control (NSC) rulesets are defined, implemented and maintained.",
+   "summary_ar": "تُحدَّد معايير تهيئة مجموعات قواعد ضوابط أمن الشبكة (مثل جدران الحماية) وتُطبَّق ويُحافَظ عليها.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 1.2.1"
+  },
+  "PCI:1.2.7": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 1.2.7",
+   "control_title": "Requirement 1: Install and Maintain Network Security Controls",
+   "summary_en": "NSC configurations are reviewed at least once every six months to confirm they are still relevant and effective.",
+   "summary_ar": "تُراجَع تهيئة ضوابط أمن الشبكة مرة على الأقل كل ستة أشهر للتأكد من أنها ما زالت لازمة وفعّالة.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 1.2.7"
+  },
+  "PCI:1.3.1": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 1.3.1",
+   "control_title": "Requirement 1: Install and Maintain Network Security Controls",
+   "summary_en": "Inbound traffic to the cardholder data environment (CDE) is limited to what is necessary; everything else is explicitly denied.",
+   "summary_ar": "تقتصر حركة المرور الواردة إلى بيئة بيانات حاملي البطاقات (CDE) على الضروري فقط، ويُمنع كل ما عداها صراحةً.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 1.3.1"
+  },
+  "PCI:1.3.2": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 1.3.2",
+   "control_title": "Requirement 1: Install and Maintain Network Security Controls",
+   "summary_en": "Outbound traffic from the CDE is limited to what is necessary; everything else is explicitly denied.",
+   "summary_ar": "تقتصر حركة المرور الصادرة من بيئة بيانات حاملي البطاقات على الضروري فقط، ويُمنع كل ما عداها صراحةً.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 1.3.2"
+  },
+  "PCI:1.4.1": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 1.4.1",
+   "control_title": "Requirement 1: Install and Maintain Network Security Controls",
+   "summary_en": "Network security controls are placed between trusted and untrusted networks.",
+   "summary_ar": "توضع ضوابط أمن الشبكة بين الشبكات الموثوقة والشبكات غير الموثوقة.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 1.4.1"
+  },
+  "PCI:10.2.1": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 10.2.1",
+   "control_title": "Requirement 10: Log and Monitor All Access",
+   "summary_en": "Audit logs are enabled and active for all system components and cardholder data.",
+   "summary_ar": "تكون سجلات التدقيق مفعّلة وتعمل على جميع مكونات النظام وبيانات حاملي البطاقات.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 10.2.1"
+  },
+  "PCI:10.2.1.2": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 10.2.1.2",
+   "control_title": "Requirement 10: Log and Monitor All Access",
+   "summary_en": "Audit logs record every action taken by anyone with administrative access.",
+   "summary_ar": "تسجّل سجلات التدقيق كل إجراء يقوم به أي شخص لديه صلاحيات إدارية.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 10.2.1.2"
+  },
+  "PCI:10.3.2": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 10.3.2",
+   "control_title": "Requirement 10: Log and Monitor All Access",
+   "summary_en": "Audit log files are protected so individuals cannot modify them.",
+   "summary_ar": "تُحمى ملفات سجلات التدقيق بحيث لا يستطيع الأفراد تعديلها.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 10.3.2"
+  },
+  "PCI:10.4.1": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 10.4.1",
+   "control_title": "Requirement 10: Log and Monitor All Access",
+   "summary_en": "Security events and logs of critical and CDE systems are reviewed at least once daily.",
+   "summary_ar": "تُراجع الأحداث الأمنية وسجلات الأنظمة الحرجة وأنظمة بيئة البطاقات مرة يوميًا على الأقل.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 10.4.1"
+  },
+  "PCI:10.4.1.1": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 10.4.1.1",
+   "control_title": "Requirement 10: Log and Monitor All Access",
+   "summary_en": "Automated mechanisms are used to review audit logs (mandatory since 31 March 2025).",
+   "summary_ar": "تُستخدم آليات مؤتمتة لمراجعة سجلات التدقيق (إلزامي منذ 31 مارس 2025).",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 10.4.1.1"
+  },
+  "PCI:10.5.1": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 10.5.1",
+   "control_title": "Requirement 10: Log and Monitor All Access",
+   "summary_en": "Audit log history is kept for at least 12 months, with the most recent three months immediately available.",
+   "summary_ar": "يُحتفظ بسجلات التدقيق 12 شهرًا على الأقل، مع إتاحة آخر ثلاثة أشهر فورًا.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 10.5.1"
+  },
+  "PCI:10.6.1": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 10.6.1",
+   "control_title": "Requirement 10: Log and Monitor All Access",
+   "summary_en": "System clocks are synchronised using time-synchronisation technology.",
+   "summary_ar": "تُزامَن ساعات الأنظمة باستخدام تقنية مزامنة الوقت.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 10.6.1"
+  },
+  "PCI:11.3.1": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 11.3.1",
+   "control_title": "Requirement 11: Test Security of Systems and Networks Regularly",
+   "summary_en": "Internal vulnerability scans run at least every three months; high-risk and critical findings are fixed and confirmed by rescans.",
+   "summary_ar": "تُجرى فحوصات الثغرات الداخلية مرة على الأقل كل ثلاثة أشهر، وتُعالَج الثغرات العالية والحرجة ويُتأكد من ذلك بإعادة الفحص.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 11.3.1"
+  },
+  "PCI:11.3.2": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 11.3.2",
+   "control_title": "Requirement 11: Test Security of Systems and Networks Regularly",
+   "summary_en": "External vulnerability scans run at least every three months by a PCI SSC Approved Scanning Vendor (ASV), with passing results.",
+   "summary_ar": "تُجرى فحوصات الثغرات الخارجية مرة على الأقل كل ثلاثة أشهر بواسطة جهة فحص معتمدة من مجلس PCI (ASV) مع نتائج ناجحة.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 11.3.2"
+  },
+  "PCI:11.4.1": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 11.4.1",
+   "control_title": "Requirement 11: Test Security of Systems and Networks Regularly",
+   "summary_en": "A documented penetration-testing methodology covers the CDE perimeter and critical systems, with qualified and organisationally independent testers.",
+   "summary_ar": "توجد منهجية موثقة لاختبار الاختراق تغطي محيط بيئة البطاقات والأنظمة الحرجة، ينفذها مختبرون مؤهلون ومستقلون تنظيميًا.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 11.4.1"
+  },
+  "PCI:11.4.2": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 11.4.2",
+   "control_title": "Requirement 11: Test Security of Systems and Networks Regularly",
+   "summary_en": "Internal penetration testing is done at least every 12 months and after significant changes.",
+   "summary_ar": "يُجرى اختبار الاختراق الداخلي مرة على الأقل كل 12 شهرًا وبعد التغييرات الكبيرة.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 11.4.2"
+  },
+  "PCI:11.4.3": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 11.4.3",
+   "control_title": "Requirement 11: Test Security of Systems and Networks Regularly",
+   "summary_en": "External penetration testing is done at least every 12 months and after significant changes.",
+   "summary_ar": "يُجرى اختبار الاختراق الخارجي مرة على الأقل كل 12 شهرًا وبعد التغييرات الكبيرة.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 11.4.3"
+  },
+  "PCI:11.4.5": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 11.4.5",
+   "control_title": "Requirement 11: Test Security of Systems and Networks Regularly",
+   "summary_en": "If segmentation is used to isolate the CDE, it is penetration-tested at least every 12 months and after changes to it.",
+   "summary_ar": "إذا استُخدم الفصل الشبكي لعزل بيئة البطاقات، يُختبر بالاختراق مرة على الأقل كل 12 شهرًا وبعد أي تغيير عليه.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 11.4.5"
+  },
+  "PCI:11.5.1": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 11.5.1",
+   "control_title": "Requirement 11: Test Security of Systems and Networks Regularly",
+   "summary_en": "Intrusion detection/prevention monitors all traffic at the CDE perimeter and critical points and alerts staff to suspected compromise.",
+   "summary_ar": "تراقب أنظمة كشف/منع التسلل كل حركة المرور عند محيط بيئة البطاقات والنقاط الحرجة وتنبّه الموظفين عند الاشتباه في اختراق.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 11.5.1"
+  },
+  "PCI:11.5.2": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 11.5.2",
+   "control_title": "Requirement 11: Test Security of Systems and Networks Regularly",
+   "summary_en": "A change-detection mechanism (e.g. file integrity monitoring) alerts on unauthorised changes to critical files and compares them at least weekly.",
+   "summary_ar": "تنبّه آلية لاكتشاف التغيير (مثل مراقبة سلامة الملفات) عند حدوث تغييرات غير مصرح بها في الملفات الحرجة، وتقارنها مرة أسبوعيًا على الأقل.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 11.5.2"
+  },
+  "PCI:12.1.1": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 12.1.1",
+   "control_title": "Requirement 12: Support Information Security with Organizational Policies and Programs",
+   "summary_en": "An overall information security policy is established, published, maintained and shared with relevant staff and partners.",
+   "summary_ar": "توضع سياسة شاملة لأمن المعلومات وتُنشر ويُحافَظ عليها وتُعمَّم على الموظفين والشركاء المعنيين.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 12.1.1"
+  },
+  "PCI:12.1.2": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 12.1.2",
+   "control_title": "Requirement 12: Support Information Security with Organizational Policies and Programs",
+   "summary_en": "The security policy is reviewed at least every 12 months and updated as needed.",
+   "summary_ar": "تُراجع السياسة الأمنية مرة على الأقل كل 12 شهرًا وتُحدَّث عند الحاجة.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 12.1.2"
+  },
+  "PCI:12.1.4": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 12.1.4",
+   "control_title": "Requirement 12: Support Information Security with Organizational Policies and Programs",
+   "summary_en": "Responsibility for information security is formally assigned to a CISO or another security-knowledgeable executive.",
+   "summary_ar": "تُسند مسؤولية أمن المعلومات رسميًا إلى رئيس أمن المعلومات (CISO) أو عضو آخر في الإدارة التنفيذية ملمّ بأمن المعلومات.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 12.1.4"
+  },
+  "PCI:12.10.1": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 12.10.1",
+   "control_title": "Requirement 12: Support Information Security with Organizational Policies and Programs",
+   "summary_en": "An incident response plan is ready to activate, covering roles, communication (including card brands and acquirers), containment, recovery, backups, legal reporting and all critical components.",
+   "summary_ar": "توجد خطة استجابة للحوادث جاهزة للتفعيل تغطي الأدوار والتواصل (بما في ذلك شبكات البطاقات والجهات المحصّلة) والاحتواء والتعافي والنسخ الاحتياطي والإبلاغ القانوني وجميع المكونات الحرجة.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 12.10.1"
+  },
+  "PCI:12.10.2": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 12.10.2",
+   "control_title": "Requirement 12: Support Information Security with Organizational Policies and Programs",
+   "summary_en": "At least every 12 months the incident response plan is reviewed, updated and tested.",
+   "summary_ar": "تُراجع خطة الاستجابة للحوادث وتُحدَّث وتُختبر مرة على الأقل كل 12 شهرًا.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 12.10.2"
+  },
+  "PCI:12.10.6": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 12.10.6",
+   "control_title": "Requirement 12: Support Information Security with Organizational Policies and Programs",
+   "summary_en": "The incident response plan is updated based on lessons learned and industry developments.",
+   "summary_ar": "تُحدَّث خطة الاستجابة للحوادث بناءً على الدروس المستفادة والتطورات في القطاع.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 12.10.6"
+  },
+  "PCI:12.5.1": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 12.5.1",
+   "control_title": "Requirement 12: Support Information Security with Organizational Policies and Programs",
+   "summary_en": "An inventory of in-scope system components, with a description of each one's function, is kept current.",
+   "summary_ar": "يُحتفظ بجرد محدَّث لمكونات النظام ضمن النطاق مع وصف لوظيفة كل منها.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 12.5.1"
+  },
+  "PCI:12.6.1": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 12.6.1",
+   "control_title": "Requirement 12: Support Information Security with Organizational Policies and Programs",
+   "summary_en": "A formal security awareness programme makes all staff aware of the policy and their role in protecting cardholder data.",
+   "summary_ar": "يوجد برنامج رسمي للتوعية الأمنية يُعرّف جميع الموظفين بالسياسة وبدورهم في حماية بيانات حاملي البطاقات.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 12.6.1"
+  },
+  "PCI:12.6.3": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 12.6.3",
+   "control_title": "Requirement 12: Support Information Security with Organizational Policies and Programs",
+   "summary_en": "Staff are trained on hire and at least every 12 months, and acknowledge the security policy at least every 12 months.",
+   "summary_ar": "يُدرَّب الموظفون عند التعيين ومرة على الأقل كل 12 شهرًا، ويقرّون بالاطلاع على السياسة الأمنية مرة على الأقل كل 12 شهرًا.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 12.6.3"
+  },
+  "PCI:12.6.3.1": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 12.6.3.1",
+   "control_title": "Requirement 12: Support Information Security with Organizational Policies and Programs",
+   "summary_en": "Training covers threats that could affect the CDE, including phishing and social engineering.",
+   "summary_ar": "يغطي التدريب التهديدات التي قد تؤثر على بيئة البطاقات، بما في ذلك التصيد الاحتيالي والهندسة الاجتماعية.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 12.6.3.1"
+  },
+  "PCI:12.8.1": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 12.8.1",
+   "control_title": "Requirement 12: Support Information Security with Organizational Policies and Programs",
+   "summary_en": "A list of all third-party service providers that handle or could affect account data is kept, with a description of each service.",
+   "summary_ar": "يُحتفظ بقائمة بجميع مقدمي الخدمات الخارجيين الذين يتعاملون مع بيانات الحساب أو قد يؤثرون عليها، مع وصف لكل خدمة.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 12.8.1"
+  },
+  "PCI:12.8.2": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 12.8.2",
+   "control_title": "Requirement 12: Support Information Security with Organizational Policies and Programs",
+   "summary_en": "Written agreements with service providers include their acknowledgment of responsibility for the security of account data.",
+   "summary_ar": "تتضمن الاتفاقيات المكتوبة مع مقدمي الخدمات إقرارهم بمسؤوليتهم عن أمن بيانات الحساب.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 12.8.2"
+  },
+  "PCI:12.8.3": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 12.8.3",
+   "control_title": "Requirement 12: Support Information Security with Organizational Policies and Programs",
+   "summary_en": "There is an established process, including due diligence, for engaging service providers.",
+   "summary_ar": "توجد عملية معتمدة للتعاقد مع مقدمي الخدمات تشمل الفحص النافي للجهالة.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 12.8.3"
+  },
+  "PCI:12.8.4": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 12.8.4",
+   "control_title": "Requirement 12: Support Information Security with Organizational Policies and Programs",
+   "summary_en": "A programme monitors each service provider's PCI DSS compliance status at least every 12 months.",
+   "summary_ar": "يوجد برنامج لمراقبة وضع امتثال كل مقدم خدمة لمعيار PCI DSS مرة على الأقل كل 12 شهرًا.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 12.8.4"
+  },
+  "PCI:12.8.5": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 12.8.5",
+   "control_title": "Requirement 12: Support Information Security with Organizational Policies and Programs",
+   "summary_en": "Records show which PCI DSS requirements each provider manages, which the entity manages, and which are shared.",
+   "summary_ar": "توجد سجلات توضح متطلبات PCI DSS التي يديرها كل مقدم خدمة، وتلك التي تديرها الجهة، والمشتركة بينهما.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 12.8.5"
+  },
+  "PCI:2.2.1": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 2.2.1",
+   "control_title": "Requirement 2: Apply Secure Configurations to All System Components",
+   "summary_en": "Configuration (hardening) standards are developed, applied and kept current for all system components, consistent with industry-accepted benchmarks.",
+   "summary_ar": "تُعَد معايير تهيئة آمنة (تقوية) لجميع مكونات النظام وتُطبَّق وتُحدَّث بما يتوافق مع المعايير المعترف بها في القطاع.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 2.2.1"
+  },
+  "PCI:2.2.2": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 2.2.2",
+   "control_title": "Requirement 2: Apply Secure Configurations to All System Components",
+   "summary_en": "Vendor default accounts are either disabled/removed or, if used, their default password is changed.",
+   "summary_ar": "تُعطَّل الحسابات الافتراضية للمصنّعين أو تُحذف، وإذا استُخدمت تُغيَّر كلمة مرورها الافتراضية.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 2.2.2"
+  },
+  "PCI:3.2.1": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 3.2.1",
+   "control_title": "Requirement 3: Protect Stored Account Data",
+   "summary_en": "Stored account data is kept to a minimum through retention and disposal rules, with a check at least every three months that expired data has been securely deleted.",
+   "summary_ar": "يُقلَّل تخزين بيانات الحساب إلى الحد الأدنى عبر قواعد للاحتفاظ والإتلاف، مع التحقق مرة على الأقل كل ثلاثة أشهر من الحذف الآمن للبيانات المنتهية.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 3.2.1"
+  },
+  "PCI:3.3.1": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 3.3.1",
+   "control_title": "Requirement 3: Protect Stored Account Data",
+   "summary_en": "Sensitive authentication data (full track data, card verification code, PIN/PIN block) is not kept after authorization, even if encrypted.",
+   "summary_ar": "لا يُحتفظ ببيانات المصادقة الحساسة (بيانات الشريط كاملة، رمز التحقق، الرقم السري) بعد التفويض حتى لو كانت مشفرة.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 3.3.1"
+  },
+  "PCI:3.4.1": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 3.4.1",
+   "control_title": "Requirement 3: Protect Stored Account Data",
+   "summary_en": "The card number (PAN) is masked when displayed: the BIN and last four digits are the most shown, unless a person has a documented business need to see more.",
+   "summary_ar": "يُقنَّع رقم البطاقة (PAN) عند عرضه، فلا يظهر أكثر من رقم الجهة المصدرة (BIN) وآخر أربعة أرقام إلا لمن لديه حاجة عمل موثقة.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 3.4.1"
+  },
+  "PCI:3.5.1": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 3.5.1",
+   "control_title": "Requirement 3: Protect Stored Account Data",
+   "summary_en": "The PAN is unreadable wherever it is stored, using strong cryptography with key management, tokenization, truncation or keyed hashing.",
+   "summary_ar": "يكون رقم البطاقة غير قابل للقراءة أينما خُزّن، باستخدام تشفير قوي مع إدارة المفاتيح، أو الاستبدال برموز، أو الاقتطاع، أو التجزئة بمفتاح.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 3.5.1"
+  },
+  "PCI:3.6.1": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 3.6.1",
+   "control_title": "Requirement 3: Protect Stored Account Data",
+   "summary_en": "Procedures protect the cryptographic keys that protect stored account data against disclosure and misuse (few custodians, separate key-encrypting keys, few storage locations).",
+   "summary_ar": "توجد إجراءات لحماية مفاتيح التشفير التي تحمي بيانات الحساب المخزنة من الكشف وسوء الاستخدام (عدد قليل من الأمناء، ومفاتيح تشفير مفاتيح منفصلة، ومواقع تخزين محدودة).",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 3.6.1"
+  },
+  "PCI:3.7.1": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 3.7.1",
+   "control_title": "Requirement 3: Protect Stored Account Data",
+   "summary_en": "Key-management procedures cover generating strong cryptographic keys.",
+   "summary_ar": "تشمل إجراءات إدارة المفاتيح توليد مفاتيح تشفير قوية.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 3.7.1"
+  },
+  "PCI:3.7.2": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 3.7.2",
+   "control_title": "Requirement 3: Protect Stored Account Data",
+   "summary_en": "Key-management procedures cover distributing keys securely.",
+   "summary_ar": "تشمل إجراءات إدارة المفاتيح توزيع المفاتيح بشكل آمن.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 3.7.2"
+  },
+  "PCI:3.7.3": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 3.7.3",
+   "control_title": "Requirement 3: Protect Stored Account Data",
+   "summary_en": "Key-management procedures cover storing keys securely.",
+   "summary_ar": "تشمل إجراءات إدارة المفاتيح تخزين المفاتيح بشكل آمن.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 3.7.3"
+  },
+  "PCI:3.7.4": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 3.7.4",
+   "control_title": "Requirement 3: Protect Stored Account Data",
+   "summary_en": "Keys are changed at the end of their defined cryptoperiod.",
+   "summary_ar": "تُغيَّر المفاتيح عند انتهاء فترة صلاحيتها المحددة.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 3.7.4"
+  },
+  "PCI:3.7.5": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 3.7.5",
+   "control_title": "Requirement 3: Protect Stored Account Data",
+   "summary_en": "Keys are retired, replaced or destroyed at the end of their cryptoperiod or when weakened or compromised, and retired keys are not used to encrypt.",
+   "summary_ar": "تُسحب المفاتيح أو تُستبدل أو تُتلف عند انتهاء صلاحيتها أو ضعفها أو الاشتباه في اختراقها، ولا تُستخدم المفاتيح المسحوبة للتشفير.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 3.7.5"
+  },
+  "PCI:3.7.6": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 3.7.6",
+   "control_title": "Requirement 3: Protect Stored Account Data",
+   "summary_en": "Manual clear-text key operations are done under split knowledge and dual control.",
+   "summary_ar": "تُنفَّذ العمليات اليدوية على المفاتيح بنص واضح وفق مبدأي تقسيم المعرفة والرقابة الثنائية.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 3.7.6"
+  },
+  "PCI:4.2.1": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 4.2.1",
+   "control_title": "Requirement 4: Protect Cardholder Data with Strong Cryptography During Transmission",
+   "summary_en": "Strong cryptography protects the PAN when it travels over open, public networks: only trusted keys/certificates, no insecure protocol versions, valid certificates.",
+   "summary_ar": "يحمي التشفير القوي رقم البطاقة أثناء انتقاله عبر الشبكات العامة: مفاتيح وشهادات موثوقة فقط، ولا إصدارات غير آمنة من البروتوكولات، وشهادات صالحة.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 4.2.1"
+  },
+  "PCI:5.2.1": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 5.2.1",
+   "control_title": "Requirement 5: Protect All Systems and Networks from Malicious Software",
+   "summary_en": "Anti-malware is deployed on all system components, except those shown by periodic evaluation to be not at risk.",
+   "summary_ar": "يُثبَّت برنامج مكافحة البرمجيات الخبيثة على جميع مكونات النظام، باستثناء ما يثبت التقييم الدوري أنه غير معرَّض للخطر.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 5.2.1"
+  },
+  "PCI:5.3.1": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 5.3.1",
+   "control_title": "Requirement 5: Protect All Systems and Networks from Malicious Software",
+   "summary_en": "The anti-malware solution is kept current through automatic updates.",
+   "summary_ar": "يُحافَظ على تحديث برنامج مكافحة البرمجيات الخبيثة عبر التحديث التلقائي.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 5.3.1"
+  },
+  "PCI:5.3.5": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 5.3.5",
+   "control_title": "Requirement 5: Protect All Systems and Networks from Malicious Software",
+   "summary_en": "Users cannot disable or alter anti-malware unless management documents and approves a time-limited exception.",
+   "summary_ar": "لا يستطيع المستخدمون تعطيل برنامج مكافحة البرمجيات الخبيثة أو تعديله إلا باستثناء موثق ومعتمد من الإدارة ومحدد المدة.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 5.3.5"
+  },
+  "PCI:5.4.1": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 5.4.1",
+   "control_title": "Requirement 5: Protect All Systems and Networks from Malicious Software",
+   "summary_en": "Processes and automated mechanisms detect phishing and protect staff from it (mandatory since 31 March 2025).",
+   "summary_ar": "توجد عمليات وآليات مؤتمتة لاكتشاف التصيد الاحتيالي وحماية الموظفين منه (إلزامي منذ 31 مارس 2025).",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 5.4.1"
+  },
+  "PCI:6.2.1": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 6.2.1",
+   "control_title": "Requirement 6: Develop and Maintain Secure Systems and Software",
+   "summary_en": "Bespoke and custom software is developed securely, following industry standards, with security considered at every stage of the lifecycle.",
+   "summary_ar": "تُطوَّر البرمجيات المخصصة بشكل آمن وفق معايير القطاع، مع مراعاة الأمن في كل مرحلة من دورة الحياة.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 6.2.1"
+  },
+  "PCI:6.3.1": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 6.3.1",
+   "control_title": "Requirement 6: Develop and Maintain Secure Systems and Software",
+   "summary_en": "Security vulnerabilities are identified from recognised sources and given a risk ranking that at least flags high-risk and critical ones.",
+   "summary_ar": "تُحدَّد الثغرات الأمنية من مصادر معترف بها وتُصنَّف حسب الخطورة بحيث تُميَّز على الأقل الثغرات العالية والحرجة.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 6.3.1"
+  },
+  "PCI:6.3.2": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 6.3.2",
+   "control_title": "Requirement 6: Develop and Maintain Secure Systems and Software",
+   "summary_en": "An inventory of bespoke/custom software and its third-party components is kept to support vulnerability and patch management.",
+   "summary_ar": "يُحتفظ بجرد للبرمجيات المخصصة ومكوناتها من الأطراف الخارجية لدعم إدارة الثغرات والتحديثات.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 6.3.2"
+  },
+  "PCI:6.3.3": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 6.3.3",
+   "control_title": "Requirement 6: Develop and Maintain Secure Systems and Software",
+   "summary_en": "Patches for critical vulnerabilities are installed within one month of release; other patches within a timeframe set by the entity's risk assessment.",
+   "summary_ar": "تُثبَّت تحديثات الثغرات الحرجة خلال شهر واحد من صدورها، وباقي التحديثات خلال مدة تحددها الجهة بناءً على تقييم المخاطر.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 6.3.3"
+  },
+  "PCI:6.4.2": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 6.4.2",
+   "control_title": "Requirement 6: Develop and Maintain Secure Systems and Software",
+   "summary_en": "Public-facing web applications are protected by an automated technical solution (e.g. a WAF) that continuously detects and prevents web attacks, is kept current, logs and blocks or alerts (mandatory since 31 March 2025; replaced 6.4.1).",
+   "summary_ar": "تُحمى تطبيقات الويب العامة بحل تقني مؤتمت (مثل جدار حماية تطبيقات الويب WAF) يكتشف هجمات الويب ويمنعها باستمرار، ويُحدَّث، ويسجّل، ويمنع أو ينبّه (إلزامي منذ 31 مارس 2025 وحلّ محل 6.4.1).",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 6.4.2"
+  },
+  "PCI:6.5.1": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 6.5.1",
+   "control_title": "Requirement 6: Develop and Maintain Secure Systems and Software",
+   "summary_en": "Production changes follow documented procedures: reason and impact, approval, testing, and a way back to a secure state if the change fails.",
+   "summary_ar": "تتبع التغييرات على بيئة الإنتاج إجراءات موثقة: السبب والأثر، والاعتماد، والاختبار، وطريقة للعودة إلى حالة آمنة عند الفشل.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 6.5.1"
+  },
+  "PCI:6.5.4": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 6.5.4",
+   "control_title": "Requirement 6: Develop and Maintain Secure Systems and Software",
+   "summary_en": "Roles and functions are separated between pre-production and production so only reviewed, approved changes reach production.",
+   "summary_ar": "يُفصل بين الأدوار والمهام في بيئتي ما قبل الإنتاج والإنتاج بحيث لا يصل إلى الإنتاج إلا ما تمت مراجعته واعتماده.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 6.5.4"
+  },
+  "PCI:7.2.1": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 7.2.1",
+   "control_title": "Requirement 7: Restrict Access by Business Need to Know",
+   "summary_en": "An access-control model grants access by business need, job function and least privilege.",
+   "summary_ar": "يمنح نموذج التحكم في الوصول الصلاحيات حسب حاجة العمل والوظيفة ومبدأ الحد الأدنى من الصلاحيات.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 7.2.1"
+  },
+  "PCI:7.2.2": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 7.2.2",
+   "control_title": "Requirement 7: Restrict Access by Business Need to Know",
+   "summary_en": "Access, including privileged access, is assigned by job classification and function with the least privileges needed.",
+   "summary_ar": "تُمنح الصلاحيات، بما فيها الصلاحيات المميزة، حسب التصنيف الوظيفي وبأقل قدر لازم.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 7.2.2"
+  },
+  "PCI:7.2.4": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 7.2.4",
+   "control_title": "Requirement 7: Restrict Access by Business Need to Know",
+   "summary_en": "All user accounts and privileges, including third-party accounts, are reviewed at least every six months and management confirms they remain appropriate.",
+   "summary_ar": "تُراجع جميع حسابات المستخدمين وصلاحياتهم، بما فيها حسابات الأطراف الخارجية، مرة على الأقل كل ستة أشهر، وتؤكد الإدارة أنها ما زالت مناسبة.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 7.2.4"
+  },
+  "PCI:8.2.1": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 8.2.1",
+   "control_title": "Requirement 8: Identify Users and Authenticate Access",
+   "summary_en": "Every user gets a unique ID before accessing system components or cardholder data.",
+   "summary_ar": "يحصل كل مستخدم على معرّف فريد قبل الوصول إلى مكونات النظام أو بيانات حاملي البطاقات.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 8.2.1"
+  },
+  "PCI:8.2.2": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 8.2.2",
+   "control_title": "Requirement 8: Identify Users and Authenticate Access",
+   "summary_en": "Shared, group or generic accounts are used only when necessary, as a documented, time-limited, management-approved exception with individual identity confirmed.",
+   "summary_ar": "لا تُستخدم الحسابات المشتركة أو العامة إلا عند الضرورة، كاستثناء موثق ومحدد المدة ومعتمد من الإدارة مع التحقق من هوية الفرد.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 8.2.2"
+  },
+  "PCI:8.2.5": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 8.2.5",
+   "control_title": "Requirement 8: Identify Users and Authenticate Access",
+   "summary_en": "Access for users who leave is revoked immediately.",
+   "summary_ar": "يُلغى وصول المستخدمين المغادرين فورًا.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 8.2.5"
+  },
+  "PCI:8.2.6": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 8.2.6",
+   "control_title": "Requirement 8: Identify Users and Authenticate Access",
+   "summary_en": "Inactive user accounts are removed or disabled within 90 days of inactivity.",
+   "summary_ar": "تُحذف حسابات المستخدمين غير النشطة أو تُعطَّل خلال 90 يومًا من عدم النشاط.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 8.2.6"
+  },
+  "PCI:8.2.7": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 8.2.7",
+   "control_title": "Requirement 8: Identify Users and Authenticate Access",
+   "summary_en": "Third-party remote-access accounts are enabled only for the time needed, disabled when not in use and monitored for unexpected activity.",
+   "summary_ar": "تُفعَّل حسابات الوصول عن بُعد للأطراف الخارجية للمدة اللازمة فقط، وتُعطَّل عند عدم الاستخدام، وتُراقب لرصد أي نشاط غير متوقع.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 8.2.7"
+  },
+  "PCI:8.3.4": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 8.3.4",
+   "control_title": "Requirement 8: Identify Users and Authenticate Access",
+   "summary_en": "Failed logins are limited: the ID is locked after no more than 10 attempts, for at least 30 minutes or until identity is confirmed.",
+   "summary_ar": "تُحدَّد محاولات الدخول الفاشلة: يُقفل المعرّف بعد 10 محاولات كحد أقصى لمدة 30 دقيقة على الأقل أو حتى التحقق من الهوية.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 8.3.4"
+  },
+  "PCI:8.3.6": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 8.3.6",
+   "control_title": "Requirement 8: Identify Users and Authenticate Access",
+   "summary_en": "Passwords are at least 12 characters (8 if the system cannot support 12) and contain both letters and numbers.",
+   "summary_ar": "تتكون كلمات المرور من 12 حرفًا على الأقل (أو 8 إذا لم يدعم النظام 12) وتتضمن حروفًا وأرقامًا.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 8.3.6"
+  },
+  "PCI:8.4.1": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 8.4.1",
+   "control_title": "Requirement 8: Identify Users and Authenticate Access",
+   "summary_en": "MFA is required for all non-console access into the CDE by personnel with administrative access.",
+   "summary_ar": "تُفرض المصادقة متعددة العوامل على كل وصول غير مباشر (عبر الشبكة) إلى بيئة بيانات البطاقات للموظفين ذوي الصلاحيات الإدارية.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 8.4.1"
+  },
+  "PCI:8.4.2": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 8.4.2",
+   "control_title": "Requirement 8: Identify Users and Authenticate Access",
+   "summary_en": "MFA is required for all non-console access into the CDE, for every user (mandatory since 31 March 2025).",
+   "summary_ar": "تُفرض المصادقة متعددة العوامل على كل وصول غير مباشر إلى بيئة بيانات البطاقات لجميع المستخدمين (إلزامي منذ 31 مارس 2025).",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 8.4.2"
+  },
+  "PCI:8.4.3": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 8.4.3",
+   "control_title": "Requirement 8: Identify Users and Authenticate Access",
+   "summary_en": "MFA is required for all remote network access from outside the entity's network that could reach or affect the CDE.",
+   "summary_ar": "تُفرض المصادقة متعددة العوامل على كل وصول عن بُعد من خارج شبكة الجهة يمكنه الوصول إلى بيئة البطاقات أو التأثير عليها.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 8.4.3"
+  },
+  "PCI:8.5.1": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 8.5.1",
+   "control_title": "Requirement 8: Identify Users and Authenticate Access",
+   "summary_en": "MFA systems resist replay, cannot be bypassed (except documented, approved, time-limited exceptions), use at least two different factor types and need all factors to succeed.",
+   "summary_ar": "تقاوم أنظمة المصادقة متعددة العوامل هجمات إعادة الإرسال، ولا يمكن تجاوزها (إلا باستثناء موثق ومعتمد ومحدد المدة)، وتستخدم نوعين مختلفين من العوامل على الأقل، وتتطلب نجاح جميع العوامل.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 8.5.1"
+  },
+  "PCI:9.2.1": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 9.2.1",
+   "control_title": "Requirement 9: Restrict Physical Access to Cardholder Data",
+   "summary_en": "Facility entry controls restrict physical access to systems in the CDE.",
+   "summary_ar": "تُقيِّد ضوابط الدخول إلى المنشأة الوصولَ المادي إلى أنظمة بيئة بيانات البطاقات.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 9.2.1"
+  },
+  "PCI:9.2.1.1": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 9.2.1.1",
+   "control_title": "Requirement 9: Restrict Physical Access to Cardholder Data",
+   "summary_en": "Individual physical access to sensitive areas is monitored by cameras or access-control mechanisms, protected from tampering, reviewed, and the data kept for at least three months.",
+   "summary_ar": "يُراقب الدخول الفردي إلى المناطق الحساسة بالكاميرات أو أنظمة التحكم في الدخول، وتُحمى من العبث، وتُراجع، ويُحتفظ بالبيانات ثلاثة أشهر على الأقل.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 9.2.1.1"
+  },
+  "PCI:9.3.1": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 9.3.1",
+   "control_title": "Requirement 9: Restrict Physical Access to Cardholder Data",
+   "summary_en": "Procedures authorise and manage staff physical access to the CDE: identifying personnel, changing access, revoking badges.",
+   "summary_ar": "توجد إجراءات لاعتماد وإدارة الوصول المادي للموظفين إلى بيئة البطاقات: تحديد الموظفين، وتعديل الصلاحيات، وإلغاء البطاقات.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 9.3.1"
+  },
+  "PCI:9.4.1.1": {
+   "framework": "PCI DSS v4.0.1",
+   "control_id": "PCI DSS 9.4.1.1",
+   "control_title": "Requirement 9: Restrict Physical Access to Cardholder Data",
+   "summary_en": "Offline media backups containing cardholder data are stored in a secure location.",
+   "summary_ar": "تُخزَّن النسخ الاحتياطية غير المتصلة التي تحتوي بيانات حاملي البطاقات في مكان آمن.",
+   "verbatim": false,
+   "url": "https://www.pcisecuritystandards.org/document_library/",
+   "where": "PCI DSS v4.0.1 (June 2024), Requirement 9.4.1.1"
+  },
+  "SWIFT:1.1": {
+   "framework": "SWIFT CSCF v2026",
+   "control_id": "SWIFT CSCF 1.1",
+   "control_title": "Swift Environment Protection",
+   "summary_en": "Mandatory control: the local Swift infrastructure is placed in a secure zone, segregated from the general IT environment and the internet, with restricted and controlled connections in and out.",
+   "summary_ar": "ضابط إلزامي: توضع البنية التحتية المحلية لسويفت في منطقة آمنة معزولة عن بيئة تقنية المعلومات العامة وعن الإنترنت، مع تقييد الاتصالات الواردة والصادرة وضبطها.",
+   "verbatim": false,
+   "url": "https://www.swift.com/myswift/customer-security-programme-csp/security-controls",
+   "where": "Swift Customer Security Controls Framework v2026, control 1.1 (full text requires a Swift login)"
+  },
+  "SWIFT:2.9": {
+   "framework": "SWIFT CSCF v2026",
+   "control_id": "SWIFT CSCF 2.9",
+   "control_title": "Transaction Business Controls",
+   "summary_en": "Mandatory control: business controls (e.g. limits, out-of-hours and unusual-activity checks, reconciliation) restrict Swift transaction activity to what is validated and expected, so fraudulent payments are detected or stopped.",
+   "summary_ar": "ضابط إلزامي: تقيّد الضوابط التجارية (مثل الحدود القصوى، وفحص العمليات خارج أوقات العمل والنشاط غير المعتاد، والمطابقة) معاملات سويفت بما هو متوقع ومُتحقق منه، لاكتشاف المدفوعات الاحتيالية أو إيقافها.",
+   "verbatim": false,
+   "url": "https://www.swift.com/myswift/customer-security-programme-csp/security-controls",
+   "where": "Swift Customer Security Controls Framework v2026, control 2.9 (full text requires a Swift login)"
+  }
+ }
+}

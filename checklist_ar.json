@@ -1,0 +1,2691 @@
+[
+ {
+  "id": 1,
+  "domain": "gov",
+  "domain_name": "الحوكمة وإدارة المخاطر والتوعية",
+  "domain_icon": "🏛️",
+  "tldr": "سياسة أمنية معتمدة مع مساءلة واضحة",
+  "standards": [
+   {
+    "key": "PCI:12.1.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 12.1.1",
+    "control_title": "Requirement 12: Support Information Security with Organizational Policies and Programs",
+    "summary_own_words": "توضع سياسة شاملة لأمن المعلومات وتُنشر ويُحافَظ عليها وتُعمَّم على الموظفين والشركاء المعنيين.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 12.1.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:12.1.2",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 12.1.2",
+    "control_title": "Requirement 12: Support Information Security with Organizational Policies and Programs",
+    "summary_own_words": "تُراجع السياسة الأمنية مرة على الأقل كل 12 شهرًا وتُحدَّث عند الحاجة.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 12.1.2",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:12.1.4",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 12.1.4",
+    "control_title": "Requirement 12: Support Information Security with Organizational Policies and Programs",
+    "summary_own_words": "تُسند مسؤولية أمن المعلومات رسميًا إلى رئيس أمن المعلومات (CISO) أو عضو آخر في الإدارة التنفيذية ملمّ بأمن المعلومات.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 12.1.4",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "ISO:A.5.1",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.5.1",
+    "control_title": "Policies for information security",
+    "summary_own_words": "تعتمد الإدارة سياسة أمنية وسياسات تفصيلية تُنشر وتُعمَّم ويُقَر بها وتُراجع على فترات مخططة.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.1",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "ISO:A.5.2",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.5.2",
+    "control_title": "Information security roles and responsibilities",
+    "summary_own_words": "تُحدَّد أدوار ومسؤوليات أمن المعلومات وتُوزَّع.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.2",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "CSF:GV.PO-01",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF GV.PO-01",
+    "control_title": "GOVERN function, subcategory GV.PO-01",
+    "summary_own_words": "توضع سياسة لإدارة مخاطر الأمن السيبراني بناءً على سياق المؤسسة واستراتيجيتها وأولوياتها، وتُعمَّم ويُلزَم بها.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   },
+   {
+    "key": "CSF:GV.RR-02",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF GV.RR-02",
+    "control_title": "GOVERN function, subcategory GV.RR-02",
+    "summary_own_words": "تُحدَّد الأدوار والمسؤوليات والصلاحيات المتعلقة بإدارة مخاطر الأمن السيبراني وتُعمَّم وتُفهم ويُلزَم بها.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   }
+  ],
+  "audit_question": "هل لديكم سياسة لأمن المعلومات معتمدة من الإدارة العليا، تُراجع مرة على الأقل كل 12 شهرًا، مع إسناد مسؤولية الأمن رسميًا إلى رئيس أمن المعلومات أو عضو آخر في الإدارة التنفيذية؟",
+  "action_items": [
+   "طلب السياسة وما يثبت اعتمادها وتاريخ آخر مراجعة لها.",
+   "التأكد من تعميم السياسة على جميع الموظفين وإقرارهم بالاطلاع عليها.",
+   "التأكد من إسناد مسؤولية رئيس أمن المعلومات كتابيًا مع خط إبلاغ إلى مجلس الإدارة."
+  ],
+  "risk": "Medium",
+  "urgency": "1–3 Months",
+  "risk_label": "متوسطة",
+  "urgency_label": "1–3 أشهر",
+  "owner": "رئيس أمن المعلومات / مجلس الإدارة",
+  "justification": "بدون سياسة حديثة ومعتمدة تُطبَّق الضوابط بشكل غير متسق ولا يكون أحد مسؤولًا، والجهات الرقابية ومقيّمو PCI يبدؤون بالتحقق من ذلك."
+ },
+ {
+  "id": 2,
+  "domain": "gov",
+  "domain_name": "الحوكمة وإدارة المخاطر والتوعية",
+  "domain_icon": "🏛️",
+  "tldr": "تقييم رسمي لمخاطر الأمن السيبراني",
+  "standards": [
+   {
+    "key": "ISO:Clause 6.1.2",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 Clause 6.1.2",
+    "control_title": "Information security risk assessment",
+    "summary_own_words": "تحدد المؤسسة عملية لتقييم المخاطر بمعايير للقبول، وتحدد المخاطر ومالكيها، وتحللها وتقيّمها.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Clause 6.1.2",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "ISO:Clause 8.2",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 Clause 8.2",
+    "control_title": "Information security risk assessment (operation)",
+    "summary_own_words": "تُجرى تقييمات المخاطر على فترات مخططة وعند حدوث تغييرات كبيرة، وتُوثَّق النتائج.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Clause 8.2",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "CSF:ID.RA-05",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF ID.RA-05",
+    "control_title": "IDENTIFY function, subcategory ID.RA-05",
+    "summary_own_words": "تُستخدم التهديدات والثغرات والاحتمالات والآثار لفهم المخاطر الكامنة وتحديد أولويات الاستجابة لها.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   },
+   {
+    "key": "CSF:GV.RM-02",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF GV.RM-02",
+    "control_title": "GOVERN function, subcategory GV.RM-02",
+    "summary_own_words": "توضع بيانات شهية المخاطر وتحمّلها وتُعمَّم ويُحافَظ عليها.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   }
+  ],
+  "audit_question": "هل تُجرون تقييمًا رسميًا للمخاطر مرة سنويًا على الأقل وبعد التغييرات الكبيرة، مع سجل للمخاطر ومالكين لها وخطط لمعالجتها؟",
+  "action_items": [
+   "مراجعة أحدث تقييم للمخاطر وسجل المخاطر.",
+   "التحقق من شموله للنظام المصرفي الرئيسي والخدمات المصرفية عبر الإنترنت والهاتف وأنظمة البطاقات وأجهزة الصراف الآلي وسويفت.",
+   "التحقق من أن لكل خطر مالكًا محددًا ومهلة للمعالجة.",
+   "التأكد من اعتماد مجلس الإدارة لشهية المخاطر لدى البنك."
+  ],
+  "risk": "High",
+  "urgency": "1–3 Months",
+  "risk_label": "عالية",
+  "urgency_label": "1–3 أشهر",
+  "owner": "رئيس أمن المعلومات / رئيس إدارة المخاطر",
+  "justification": "تواجه البنوك احتيالًا موجّهًا ومهاجمين متقدمين، وبدون تقييم للمخاطر لا يُوجَّه الإنفاق الأمني نحو أكبر التهديدات."
+ },
+ {
+  "id": 3,
+  "domain": "gov",
+  "domain_name": "الحوكمة وإدارة المخاطر والتوعية",
+  "domain_icon": "🏛️",
+  "tldr": "التوعية الأمنية والتدريب على التصيد الاحتيالي",
+  "standards": [
+   {
+    "key": "PCI:12.6.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 12.6.1",
+    "control_title": "Requirement 12: Support Information Security with Organizational Policies and Programs",
+    "summary_own_words": "يوجد برنامج رسمي للتوعية الأمنية يُعرّف جميع الموظفين بالسياسة وبدورهم في حماية بيانات حاملي البطاقات.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 12.6.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:12.6.3",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 12.6.3",
+    "control_title": "Requirement 12: Support Information Security with Organizational Policies and Programs",
+    "summary_own_words": "يُدرَّب الموظفون عند التعيين ومرة على الأقل كل 12 شهرًا، ويقرّون بالاطلاع على السياسة الأمنية مرة على الأقل كل 12 شهرًا.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 12.6.3",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:12.6.3.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 12.6.3.1",
+    "control_title": "Requirement 12: Support Information Security with Organizational Policies and Programs",
+    "summary_own_words": "يغطي التدريب التهديدات التي قد تؤثر على بيئة البطاقات، بما في ذلك التصيد الاحتيالي والهندسة الاجتماعية.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 12.6.3.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "ISO:A.6.3",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.6.3",
+    "control_title": "Information security awareness, education and training",
+    "summary_own_words": "يتلقى الموظفون التوعية والتعليم والتدريب المناسب مع تحديثات منتظمة.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 6.3",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "CSF:PR.AT-01",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF PR.AT-01",
+    "control_title": "PROTECT function, subcategory PR.AT-01",
+    "summary_own_words": "يتلقى الموظفون التوعية والتدريب ليمتلكوا المعرفة والمهارات اللازمة لأداء مهامهم مع مراعاة مخاطر الأمن السيبراني.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   }
+  ],
+  "audit_question": "هل يتلقى جميع الموظفين تدريبًا للتوعية الأمنية عند التعيين ومرة سنويًا على الأقل، يشمل التصيد الاحتيالي والهندسة الاجتماعية؟",
+  "action_items": [
+   "مراجعة نسب إتمام التدريب.",
+   "مراجعة نتائج محاكاة التصيد ونسب النقر.",
+   "التحقق من وجود تدريب مخصص لموظفي الصرافة ومركز الاتصال (الهندسة الاجتماعية، طلبات التحويل المزيفة، احتيال انتحال صفة المدير التنفيذي).",
+   "التأكد من إعادة تدريب الموظفين الذين يفشلون في المحاكاة."
+  ],
+  "risk": "High",
+  "urgency": "1–3 Months",
+  "risk_label": "عالية",
+  "urgency_label": "1–3 أشهر",
+  "owner": "الموارد البشرية + رئيس أمن المعلومات",
+  "justification": "التصيد الاحتيالي والهندسة الاجتماعية من أكثر طرق اختراق البنوك شيوعًا، مثل تعليمات الدفع المزيفة المرسلة إلى موظفي المالية."
+ },
+ {
+  "id": 4,
+  "domain": "iam",
+  "domain_name": "التحكم في الوصول وإدارة الهويات",
+  "domain_icon": "🔐",
+  "tldr": "معرّفات فريدة للمستخدمين وكلمات مرور قوية",
+  "standards": [
+   {
+    "key": "PCI:8.2.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 8.2.1",
+    "control_title": "Requirement 8: Identify Users and Authenticate Access",
+    "summary_own_words": "يحصل كل مستخدم على معرّف فريد قبل الوصول إلى مكونات النظام أو بيانات حاملي البطاقات.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 8.2.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:8.2.2",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 8.2.2",
+    "control_title": "Requirement 8: Identify Users and Authenticate Access",
+    "summary_own_words": "لا تُستخدم الحسابات المشتركة أو العامة إلا عند الضرورة، كاستثناء موثق ومحدد المدة ومعتمد من الإدارة مع التحقق من هوية الفرد.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 8.2.2",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:8.3.4",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 8.3.4",
+    "control_title": "Requirement 8: Identify Users and Authenticate Access",
+    "summary_own_words": "تُحدَّد محاولات الدخول الفاشلة: يُقفل المعرّف بعد 10 محاولات كحد أقصى لمدة 30 دقيقة على الأقل أو حتى التحقق من الهوية.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 8.3.4",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:8.3.6",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 8.3.6",
+    "control_title": "Requirement 8: Identify Users and Authenticate Access",
+    "summary_own_words": "تتكون كلمات المرور من 12 حرفًا على الأقل (أو 8 إذا لم يدعم النظام 12) وتتضمن حروفًا وأرقامًا.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 8.3.6",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "ISO:A.5.16",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.5.16",
+    "control_title": "Identity management",
+    "summary_own_words": "تُدار دورة حياة الهويات بالكامل.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.16",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "ISO:A.5.17",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.5.17",
+    "control_title": "Authentication information",
+    "summary_own_words": "يُضبط تخصيص وإدارة معلومات المصادقة مثل كلمات المرور.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.17",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "CSF:PR.AA-01",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF PR.AA-01",
+    "control_title": "PROTECT function, subcategory PR.AA-01",
+    "summary_own_words": "تدير المؤسسة هويات وبيانات اعتماد المستخدمين والخدمات والأجهزة المصرح لها.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   }
+  ],
+  "audit_question": "هل لكل مستخدم معرّف فريد، وهل تُستخدم الحسابات المشتركة باستثناء موثق ومحدد المدة فقط، وهل تتكون كلمات المرور من 12 حرفًا على الأقل مع قفل الحساب بعد 10 محاولات فاشلة كحد أقصى؟",
+  "action_items": [
+   "فحص عينة من Active Directory والنظام المصرفي الرئيسي بحثًا عن حسابات مشتركة أو عامة (مثل \"teller1\").",
+   "مراجعة إعدادات سياسة كلمات المرور (12 حرفًا على الأقل، حروف وأرقام).",
+   "التحقق من أن قفل الحساب يستمر 30 دقيقة على الأقل أو حتى التحقق من هوية المستخدم."
+  ],
+  "risk": "High",
+  "urgency": "1–2 Weeks",
+  "risk_label": "عالية",
+  "urgency_label": "1–2 أسبوع",
+  "owner": "فريق إدارة الهويات والصلاحيات (IAM)",
+  "justification": "الحسابات المشتركة تجعل من المستحيل نسب معاملة احتيالية إلى شخص بعينه."
+ },
+ {
+  "id": 5,
+  "domain": "iam",
+  "domain_name": "التحكم في الوصول وإدارة الهويات",
+  "domain_icon": "🔐",
+  "tldr": "المصادقة متعددة العوامل (MFA)",
+  "standards": [
+   {
+    "key": "PCI:8.4.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 8.4.1",
+    "control_title": "Requirement 8: Identify Users and Authenticate Access",
+    "summary_own_words": "تُفرض المصادقة متعددة العوامل على كل وصول غير مباشر (عبر الشبكة) إلى بيئة بيانات البطاقات للموظفين ذوي الصلاحيات الإدارية.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 8.4.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:8.4.2",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 8.4.2",
+    "control_title": "Requirement 8: Identify Users and Authenticate Access",
+    "summary_own_words": "تُفرض المصادقة متعددة العوامل على كل وصول غير مباشر إلى بيئة بيانات البطاقات لجميع المستخدمين (إلزامي منذ 31 مارس 2025).",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 8.4.2",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:8.4.3",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 8.4.3",
+    "control_title": "Requirement 8: Identify Users and Authenticate Access",
+    "summary_own_words": "تُفرض المصادقة متعددة العوامل على كل وصول عن بُعد من خارج شبكة الجهة يمكنه الوصول إلى بيئة البطاقات أو التأثير عليها.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 8.4.3",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:8.5.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 8.5.1",
+    "control_title": "Requirement 8: Identify Users and Authenticate Access",
+    "summary_own_words": "تقاوم أنظمة المصادقة متعددة العوامل هجمات إعادة الإرسال، ولا يمكن تجاوزها (إلا باستثناء موثق ومعتمد ومحدد المدة)، وتستخدم نوعين مختلفين من العوامل على الأقل، وتتطلب نجاح جميع العوامل.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 8.5.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "ISO:A.8.5",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.8.5",
+    "control_title": "Secure authentication",
+    "summary_own_words": "تُطبَّق تقنيات وإجراءات مصادقة آمنة.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.5",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "CSF:PR.AA-03",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF PR.AA-03",
+    "control_title": "PROTECT function, subcategory PR.AA-03",
+    "summary_own_words": "تتم مصادقة المستخدمين والخدمات والأجهزة.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   }
+  ],
+  "audit_question": "هل تُفرض المصادقة متعددة العوامل على كل وصول غير مباشر (عبر الشبكة) إلى بيئة بيانات حاملي البطاقات، وعلى كل وصول إداري، وعلى كل وصول عن بُعد؟",
+  "action_items": [
+   "اختبار الدخول عبر الشبكة الافتراضية الخاصة (VPN) والوصول عن بُعد للتأكد من طلب عامل ثانٍ.",
+   "فحص وحدات التحكم الإدارية للتأكد من وجود المصادقة متعددة العوامل.",
+   "التحقق من عدم إمكانية تجاوز المصادقة متعددة العوامل، حتى من قبل المسؤولين.",
+   "مراجعة الاستثناءات الموثقة وتواريخ انتهائها."
+  ],
+  "risk": "High",
+  "urgency": "Immediate",
+  "risk_label": "عالية",
+  "urgency_label": "فوري",
+  "owner": "فريق إدارة الهويات والصلاحيات (IAM)",
+  "justification": "كلمات المرور المسروقة من أكثر طرق دخول المهاجمين شيوعًا، والمصادقة متعددة العوامل تمنع معظم هذه الهجمات. ويسري المتطلب 8.4.2 من PCI DSS على جميع المستخدمين منذ 31 مارس 2025."
+ },
+ {
+  "id": 6,
+  "domain": "iam",
+  "domain_name": "التحكم في الوصول وإدارة الهويات",
+  "domain_icon": "🔐",
+  "tldr": "الحد الأدنى من الصلاحيات والوصول القائم على الأدوار",
+  "standards": [
+   {
+    "key": "PCI:7.2.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 7.2.1",
+    "control_title": "Requirement 7: Restrict Access by Business Need to Know",
+    "summary_own_words": "يمنح نموذج التحكم في الوصول الصلاحيات حسب حاجة العمل والوظيفة ومبدأ الحد الأدنى من الصلاحيات.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 7.2.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:7.2.2",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 7.2.2",
+    "control_title": "Requirement 7: Restrict Access by Business Need to Know",
+    "summary_own_words": "تُمنح الصلاحيات، بما فيها الصلاحيات المميزة، حسب التصنيف الوظيفي وبأقل قدر لازم.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 7.2.2",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "ISO:A.5.15",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.5.15",
+    "control_title": "Access control",
+    "summary_own_words": "توضع قواعد للوصول المادي والمنطقي وتُطبَّق بناءً على متطلبات العمل والأمن.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.15",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "ISO:A.8.3",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.8.3",
+    "control_title": "Information access restriction",
+    "summary_own_words": "يُقيَّد الوصول إلى المعلومات وفق سياسة التحكم في الوصول.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.3",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "CSF:PR.AA-05",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF PR.AA-05",
+    "control_title": "PROTECT function, subcategory PR.AA-05",
+    "summary_own_words": "تُحدَّد أذونات وصلاحيات الوصول في سياسة وتُدار ويُلزَم بها وتُراجع، وتتضمن مبدأي الحد الأدنى من الصلاحيات والفصل بين المهام.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   }
+  ],
+  "audit_question": "هل تُمنح الصلاحيات حسب الدور الوظيفي (صرّاف، مسؤول قروض، مدير فرع) وفق مبدأ أقل الصلاحيات، مع اعتماد موثق؟",
+  "action_items": [
+   "مراجعة مصفوفة الأدوار والصلاحيات.",
+   "اختيار عينة من 10 مستخدمين ومقارنة صلاحياتهم بوظائفهم.",
+   "مراجعة سجلات الاعتماد للصلاحيات المختارة.",
+   "التأكد من تحديد حدود للمعاملات لكل دور."
+  ],
+  "risk": "High",
+  "urgency": "1–2 Weeks",
+  "risk_label": "عالية",
+  "urgency_label": "1–2 أسبوع",
+  "owner": "فريق إدارة الهويات والصلاحيات (IAM)",
+  "justification": "الصلاحيات الزائدة تجعل الاحتيال الداخلي والحسابات المخترقة أكثر ضررًا بكثير."
+ },
+ {
+  "id": 7,
+  "domain": "iam",
+  "domain_name": "التحكم في الوصول وإدارة الهويات",
+  "domain_icon": "🔐",
+  "tldr": "المنضمون والمنتقلون والمغادرون ومراجعة الصلاحيات",
+  "standards": [
+   {
+    "key": "PCI:7.2.4",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 7.2.4",
+    "control_title": "Requirement 7: Restrict Access by Business Need to Know",
+    "summary_own_words": "تُراجع جميع حسابات المستخدمين وصلاحياتهم، بما فيها حسابات الأطراف الخارجية، مرة على الأقل كل ستة أشهر، وتؤكد الإدارة أنها ما زالت مناسبة.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 7.2.4",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:8.2.5",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 8.2.5",
+    "control_title": "Requirement 8: Identify Users and Authenticate Access",
+    "summary_own_words": "يُلغى وصول المستخدمين المغادرين فورًا.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 8.2.5",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:8.2.6",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 8.2.6",
+    "control_title": "Requirement 8: Identify Users and Authenticate Access",
+    "summary_own_words": "تُحذف حسابات المستخدمين غير النشطة أو تُعطَّل خلال 90 يومًا من عدم النشاط.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 8.2.6",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "ISO:A.5.18",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.5.18",
+    "control_title": "Access rights",
+    "summary_own_words": "تُمنح صلاحيات الوصول وتُراجع وتُعدَّل وتُلغى وفق سياسة التحكم في الوصول.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.18",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "CSF:PR.AA-05",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF PR.AA-05",
+    "control_title": "PROTECT function, subcategory PR.AA-05",
+    "summary_own_words": "تُحدَّد أذونات وصلاحيات الوصول في سياسة وتُدار ويُلزَم بها وتُراجع، وتتضمن مبدأي الحد الأدنى من الصلاحيات والفصل بين المهام.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   }
+  ],
+  "audit_question": "هل يُلغى الوصول فورًا عند مغادرة الموظفين، وهل تُعطَّل الحسابات غير النشطة خلال 90 يومًا، وهل تُراجع جميع الصلاحيات مرة على الأقل كل ستة أشهر؟",
+  "action_items": [
+   "مقارنة قائمة المغادرين من الموارد البشرية لآخر 3 أشهر مع الحسابات النشطة.",
+   "استخراج تقرير بالحسابات غير النشطة (بلا دخول منذ 90 يومًا أو أكثر).",
+   "مراجعة اعتماد آخر مراجعة للصلاحيات.",
+   "التأكد من سحب الصلاحيات القديمة من الموظفين الذين انتقلوا إلى أدوار أخرى."
+  ],
+  "risk": "High",
+  "urgency": "Immediate",
+  "risk_label": "عالية",
+  "urgency_label": "فوري",
+  "owner": "فريق إدارة الهويات + الموارد البشرية",
+  "justification": "الحسابات المتروكة للموظفين السابقين مسار شائع للاحتيال الداخلي وللمهاجمين من الخارج."
+ },
+ {
+  "id": 8,
+  "domain": "iam",
+  "domain_name": "التحكم في الوصول وإدارة الهويات",
+  "domain_icon": "🔐",
+  "tldr": "إدارة الوصول المميز",
+  "standards": [
+   {
+    "key": "ISO:A.8.2",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.8.2",
+    "control_title": "Privileged access rights",
+    "summary_own_words": "يُقيَّد تخصيص الصلاحيات المميزة واستخدامها ويُدار.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.2",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "PCI:7.2.2",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 7.2.2",
+    "control_title": "Requirement 7: Restrict Access by Business Need to Know",
+    "summary_own_words": "تُمنح الصلاحيات، بما فيها الصلاحيات المميزة، حسب التصنيف الوظيفي وبأقل قدر لازم.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 7.2.2",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:8.4.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 8.4.1",
+    "control_title": "Requirement 8: Identify Users and Authenticate Access",
+    "summary_own_words": "تُفرض المصادقة متعددة العوامل على كل وصول غير مباشر (عبر الشبكة) إلى بيئة بيانات البطاقات للموظفين ذوي الصلاحيات الإدارية.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 8.4.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:10.2.1.2",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 10.2.1.2",
+    "control_title": "Requirement 10: Log and Monitor All Access",
+    "summary_own_words": "تسجّل سجلات التدقيق كل إجراء يقوم به أي شخص لديه صلاحيات إدارية.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 10.2.1.2",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "CSF:PR.AA-05",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF PR.AA-05",
+    "control_title": "PROTECT function, subcategory PR.AA-05",
+    "summary_own_words": "تُحدَّد أذونات وصلاحيات الوصول في سياسة وتُدار ويُلزَم بها وتُراجع، وتتضمن مبدأي الحد الأدنى من الصلاحيات والفصل بين المهام.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   }
+  ],
+  "audit_question": "كيف تُضبط الحسابات ذات الصلاحيات العليا (مسؤولو النطاق، مسؤولو قواعد البيانات، مسؤولو النظام المصرفي الرئيسي)، وهل تُسجَّل جميع أفعالهم؟",
+  "action_items": [
+   "حصر حسابات المسؤولين والتحقق من وجود مبرر لكل منها.",
+   "التحقق من وجود خزنة لكلمات المرور و/أو تسجيل للجلسات.",
+   "التأكد من استخدام المسؤولين لحسابات منفصلة للعمل الإداري والعمل اليومي.",
+   "مراجعة سجلات أفعال المسؤولين."
+  ],
+  "risk": "High",
+  "urgency": "1–2 Weeks",
+  "risk_label": "عالية",
+  "urgency_label": "1–2 أسبوع",
+  "owner": "فريق إدارة الهويات والصلاحيات (IAM)",
+  "justification": "حسابات المسؤولين هي الهدف الأول للمهاجمين، واختراق حساب مسؤول واحد قد يكشف البنك بأكمله."
+ },
+ {
+  "id": 9,
+  "domain": "iam",
+  "domain_name": "التحكم في الوصول وإدارة الهويات",
+  "domain_icon": "🔐",
+  "tldr": "الفصل بين المهام (المُنشئ والمُعتمِد)",
+  "standards": [
+   {
+    "key": "ISO:A.5.3",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.5.3",
+    "control_title": "Segregation of duties",
+    "summary_own_words": "يُفصل بين المهام ومجالات المسؤولية المتعارضة.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.3",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "PCI:6.5.4",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 6.5.4",
+    "control_title": "Requirement 6: Develop and Maintain Secure Systems and Software",
+    "summary_own_words": "يُفصل بين الأدوار والمهام في بيئتي ما قبل الإنتاج والإنتاج بحيث لا يصل إلى الإنتاج إلا ما تمت مراجعته واعتماده.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 6.5.4",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "CSF:PR.AA-05",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF PR.AA-05",
+    "control_title": "PROTECT function, subcategory PR.AA-05",
+    "summary_own_words": "تُحدَّد أذونات وصلاحيات الوصول في سياسة وتُدار ويُلزَم بها وتُراجع، وتتضمن مبدأي الحد الأدنى من الصلاحيات والفصل بين المهام.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   }
+  ],
+  "audit_question": "هل يُفصل بين المهام المتعارضة؟ مثلًا: هل يمكن لنفس الشخص إنشاء دفعة واعتمادها، وهل يمكن للمطورين النشر مباشرة في بيئة الإنتاج؟",
+  "action_items": [
+   "اختبار ضوابط المُنشئ والمُعتمِد في النظام المصرفي الرئيسي وأنظمة المدفوعات.",
+   "مراجعة تقرير تعارض المهام.",
+   "التحقق من عدم امتلاك المطورين أي وصول إلى بيئة الإنتاج."
+  ],
+  "risk": "High",
+  "urgency": "1–2 Weeks",
+  "risk_label": "عالية",
+  "urgency_label": "1–2 أسبوع",
+  "owner": "فريق إدارة الهويات + العمليات",
+  "justification": "الفصل بين المهام هو الضابط الرئيسي ضد الاحتيال الداخلي والتحويلات غير المصرح بها."
+ },
+ {
+  "id": 10,
+  "domain": "iam",
+  "domain_name": "التحكم في الوصول وإدارة الهويات",
+  "domain_icon": "🔐",
+  "tldr": "الوصول المادي إلى مراكز البيانات وغرف الخوادم",
+  "standards": [
+   {
+    "key": "PCI:9.2.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 9.2.1",
+    "control_title": "Requirement 9: Restrict Physical Access to Cardholder Data",
+    "summary_own_words": "تُقيِّد ضوابط الدخول إلى المنشأة الوصولَ المادي إلى أنظمة بيئة بيانات البطاقات.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 9.2.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:9.2.1.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 9.2.1.1",
+    "control_title": "Requirement 9: Restrict Physical Access to Cardholder Data",
+    "summary_own_words": "يُراقب الدخول الفردي إلى المناطق الحساسة بالكاميرات أو أنظمة التحكم في الدخول، وتُحمى من العبث، وتُراجع، ويُحتفظ بالبيانات ثلاثة أشهر على الأقل.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 9.2.1.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:9.3.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 9.3.1",
+    "control_title": "Requirement 9: Restrict Physical Access to Cardholder Data",
+    "summary_own_words": "توجد إجراءات لاعتماد وإدارة الوصول المادي للموظفين إلى بيئة البطاقات: تحديد الموظفين، وتعديل الصلاحيات، وإلغاء البطاقات.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 9.3.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "ISO:A.7.1",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.7.1",
+    "control_title": "Physical security perimeters",
+    "summary_own_words": "تحمي المحيطات الأمنية المناطق التي تضم المعلومات والأصول.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 7.1",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "ISO:A.7.2",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.7.2",
+    "control_title": "Physical entry",
+    "summary_own_words": "تُحمى المناطق الآمنة بضوابط للدخول.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 7.2",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "ISO:A.7.4",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.7.4",
+    "control_title": "Physical security monitoring",
+    "summary_own_words": "تُراقب المباني باستمرار لرصد الوصول المادي غير المصرح به.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 7.4",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "CSF:PR.AA-06",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF PR.AA-06",
+    "control_title": "PROTECT function, subcategory PR.AA-06",
+    "summary_own_words": "يُدار الوصول المادي إلى الأصول ويُراقب ويُفرض بما يتناسب مع المخاطر.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   }
+  ],
+  "audit_question": "هل يُضبط الدخول إلى مراكز البيانات وغرف الخوادم بالبطاقات، ويُسجَّل، ويُراقب بكاميرات مع الاحتفاظ بالتسجيلات 3 أشهر على الأقل؟",
+  "action_items": [
+   "معاينة المنشأة ونقاط الدخول إليها.",
+   "مراجعة سجلات البطاقات وسجلات الزوار.",
+   "التحقق من مدة الاحتفاظ بتسجيلات الكاميرات.",
+   "مراجعة قائمة الأشخاص المصرح لهم بدخول مركز البيانات."
+  ],
+  "risk": "Medium",
+  "urgency": "1–3 Months",
+  "risk_label": "متوسطة",
+  "urgency_label": "1–3 أشهر",
+  "owner": "إدارة المرافق + عمليات تقنية المعلومات",
+  "justification": "الوصول المادي يمكنه تجاوز جميع الضوابط المنطقية."
+ },
+ {
+  "id": 11,
+  "domain": "net",
+  "domain_name": "أمن الشبكات والبنية التحتية",
+  "domain_icon": "🌐",
+  "tldr": "الفصل الشبكي",
+  "standards": [
+   {
+    "key": "PCI:1.3.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 1.3.1",
+    "control_title": "Requirement 1: Install and Maintain Network Security Controls",
+    "summary_own_words": "تقتصر حركة المرور الواردة إلى بيئة بيانات حاملي البطاقات (CDE) على الضروري فقط، ويُمنع كل ما عداها صراحةً.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 1.3.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:1.3.2",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 1.3.2",
+    "control_title": "Requirement 1: Install and Maintain Network Security Controls",
+    "summary_own_words": "تقتصر حركة المرور الصادرة من بيئة بيانات حاملي البطاقات على الضروري فقط، ويُمنع كل ما عداها صراحةً.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 1.3.2",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:1.4.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 1.4.1",
+    "control_title": "Requirement 1: Install and Maintain Network Security Controls",
+    "summary_own_words": "توضع ضوابط أمن الشبكة بين الشبكات الموثوقة والشبكات غير الموثوقة.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 1.4.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:11.4.5",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 11.4.5",
+    "control_title": "Requirement 11: Test Security of Systems and Networks Regularly",
+    "summary_own_words": "إذا استُخدم الفصل الشبكي لعزل بيئة البطاقات، يُختبر بالاختراق مرة على الأقل كل 12 شهرًا وبعد أي تغيير عليه.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 11.4.5",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "ISO:A.8.22",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.8.22",
+    "control_title": "Segregation of networks",
+    "summary_own_words": "يُفصل بين مجموعات الخدمات والمستخدمين والأنظمة داخل الشبكة.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.22",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "CSF:PR.IR-01",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF PR.IR-01",
+    "control_title": "PROTECT function, subcategory PR.IR-01",
+    "summary_own_words": "تُحمى الشبكات والبيئات من الوصول والاستخدام المنطقي غير المصرح به.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   }
+  ],
+  "audit_question": "هل بيئة بيانات حاملي البطاقات والنظام المصرفي الرئيسي وشبكة الصراف الآلي وسويفت مفصولة عن الشبكة المؤسسية وعن الإنترنت، مع السماح بالحركة الضرورية فقط؟",
+  "action_items": [
+   "مراجعة مخطط الشبكة.",
+   "فحص قواعد جدار الحماية بحثًا عن قواعد \"any-any\".",
+   "مراجعة نتائج اختبار اختراق الفصل الشبكي.",
+   "التحقق من عزل شبكة أجهزة الصراف الآلي."
+  ],
+  "risk": "High",
+  "urgency": "1–2 Weeks",
+  "risk_label": "عالية",
+  "urgency_label": "1–2 أسبوع",
+  "owner": "فريق أمن الشبكات",
+  "justification": "الشبكة المسطحة تسمح للمهاجم بالانتقال من رسالة تصيد واحدة إلى أنظمة المدفوعات."
+ },
+ {
+  "id": 12,
+  "domain": "net",
+  "domain_name": "أمن الشبكات والبنية التحتية",
+  "domain_icon": "🌐",
+  "tldr": "مراجعة قواعد جدار الحماية",
+  "standards": [
+   {
+    "key": "PCI:1.2.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 1.2.1",
+    "control_title": "Requirement 1: Install and Maintain Network Security Controls",
+    "summary_own_words": "تُحدَّد معايير تهيئة مجموعات قواعد ضوابط أمن الشبكة (مثل جدران الحماية) وتُطبَّق ويُحافَظ عليها.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 1.2.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:1.2.7",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 1.2.7",
+    "control_title": "Requirement 1: Install and Maintain Network Security Controls",
+    "summary_own_words": "تُراجَع تهيئة ضوابط أمن الشبكة مرة على الأقل كل ستة أشهر للتأكد من أنها ما زالت لازمة وفعّالة.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 1.2.7",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "ISO:A.8.20",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.8.20",
+    "control_title": "Networks security",
+    "summary_own_words": "تُؤمَّن الشبكات وأجهزتها وتُدار ويُتحكَّم فيها.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.20",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "CSF:PR.IR-01",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF PR.IR-01",
+    "control_title": "PROTECT function, subcategory PR.IR-01",
+    "summary_own_words": "تُحمى الشبكات والبيئات من الوصول والاستخدام المنطقي غير المصرح به.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   }
+  ],
+  "audit_question": "هل قواعد جدران الحماية والموجهات موثقة ومبررة وتُراجع مرة على الأقل كل ستة أشهر؟",
+  "action_items": [
+   "طلب سجلات آخر مراجعتين للقواعد.",
+   "اختيار عينة من القواعد والتحقق من وجود مبرر عمل لكل منها.",
+   "تحديد القواعد غير المستخدمة والمؤقتة لإزالتها.",
+   "التأكد من مرور تغييرات القواعد عبر عملية إدارة التغيير."
+  ],
+  "risk": "Medium",
+  "urgency": "1–3 Months",
+  "risk_label": "متوسطة",
+  "urgency_label": "1–3 أشهر",
+  "owner": "فريق أمن الشبكات",
+  "justification": "القواعد القديمة أو الواسعة أكثر من اللازم تفتح بصمت مسارات إلى المناطق الحساسة."
+ },
+ {
+  "id": 13,
+  "domain": "net",
+  "domain_name": "أمن الشبكات والبنية التحتية",
+  "domain_icon": "🌐",
+  "tldr": "التهيئة الآمنة والإعدادات الافتراضية للمصنّعين",
+  "standards": [
+   {
+    "key": "PCI:2.2.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 2.2.1",
+    "control_title": "Requirement 2: Apply Secure Configurations to All System Components",
+    "summary_own_words": "تُعَد معايير تهيئة آمنة (تقوية) لجميع مكونات النظام وتُطبَّق وتُحدَّث بما يتوافق مع المعايير المعترف بها في القطاع.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 2.2.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:2.2.2",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 2.2.2",
+    "control_title": "Requirement 2: Apply Secure Configurations to All System Components",
+    "summary_own_words": "تُعطَّل الحسابات الافتراضية للمصنّعين أو تُحذف، وإذا استُخدمت تُغيَّر كلمة مرورها الافتراضية.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 2.2.2",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "ISO:A.8.9",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.8.9",
+    "control_title": "Configuration management",
+    "summary_own_words": "تُحدَّد التهيئات الأمنية للأجهزة والبرمجيات والخدمات والشبكات وتُوثَّق وتُراقب وتُراجع.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.9",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "CSF:PR.PS-01",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF PR.PS-01",
+    "control_title": "PROTECT function, subcategory PR.PS-01",
+    "summary_own_words": "توضع ممارسات إدارة التهيئة وتُطبَّق.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   }
+  ],
+  "audit_question": "هل جميع الأنظمة مقوّاة وفق معيار تهيئة (مثل CIS Benchmarks)، مع حذف أو تغيير الحسابات وكلمات المرور الافتراضية للمصنّعين؟",
+  "action_items": [
+   "طلب معايير التقوية لكل منصة.",
+   "فحص عينة من الأنظمة بحثًا عن بيانات دخول افتراضية، خصوصًا أجهزة الصراف الآلي وأجهزة الشبكة.",
+   "تحسين مقترح: تطبيق أداة لاكتشاف الانحراف عن التهيئة المعتمدة."
+  ],
+  "risk": "High",
+  "urgency": "1–2 Weeks",
+  "risk_label": "عالية",
+  "urgency_label": "1–2 أسبوع",
+  "owner": "عمليات تقنية المعلومات",
+  "justification": "كلمات المرور الافتراضية معروفة للجميع، وهي من أول ما يجربه المهاجمون."
+ },
+ {
+  "id": 14,
+  "domain": "net",
+  "domain_name": "أمن الشبكات والبنية التحتية",
+  "domain_icon": "🌐",
+  "tldr": "حماية تطبيقات الخدمات المصرفية عبر الإنترنت",
+  "standards": [
+   {
+    "key": "PCI:6.4.2",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 6.4.2",
+    "control_title": "Requirement 6: Develop and Maintain Secure Systems and Software",
+    "summary_own_words": "تُحمى تطبيقات الويب العامة بحل تقني مؤتمت (مثل جدار حماية تطبيقات الويب WAF) يكتشف هجمات الويب ويمنعها باستمرار، ويُحدَّث، ويسجّل، ويمنع أو ينبّه (إلزامي منذ 31 مارس 2025 وحلّ محل 6.4.1).",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 6.4.2",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "ISO:A.8.26",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.8.26",
+    "control_title": "Application security requirements",
+    "summary_own_words": "تُحدَّد المتطلبات الأمنية وتُعتمد عند تطوير التطبيقات أو اقتنائها.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.26",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "CSF:PR.IR-01",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF PR.IR-01",
+    "control_title": "PROTECT function, subcategory PR.IR-01",
+    "summary_own_words": "تُحمى الشبكات والبيئات من الوصول والاستخدام المنطقي غير المصرح به.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   }
+  ],
+  "audit_question": "هل تحمي تطبيقات الخدمات المصرفية عبر الإنترنت وتطبيقات الويب وواجهات البرمجة المكشوفة للإنترنت أداةٌ مؤتمتة مثل جدار حماية تطبيقات الويب (WAF) في وضع المنع مع التنبيه؟",
+  "action_items": [
+   "التأكد من أن جدار حماية تطبيقات الويب يغطي جميع التطبيقات المكشوفة للإنترنت، بما فيها واجهات برمجة تطبيق الهاتف المصرفي.",
+   "التحقق من أنه يعمل في وضع المنع وليس المراقبة فقط.",
+   "التأكد من وصول تنبيهاته إلى مركز العمليات الأمنية."
+  ],
+  "risk": "High",
+  "urgency": "Immediate",
+  "risk_label": "عالية",
+  "urgency_label": "فوري",
+  "owner": "فريق أمن الشبكات + تطوير التطبيقات",
+  "justification": "الخدمات المصرفية عبر الإنترنت هي أكثر أسطح الهجوم انكشافًا لدى البنك، والمتطلب 6.4.2 من PCI DSS إلزامي منذ 31 مارس 2025."
+ },
+ {
+  "id": 15,
+  "domain": "net",
+  "domain_name": "أمن الشبكات والبنية التحتية",
+  "domain_icon": "🌐",
+  "tldr": "حماية بيئة سويفت",
+  "standards": [
+   {
+    "key": "SWIFT:1.1",
+    "framework": "SWIFT CSCF v2026",
+    "control_id": "SWIFT CSCF 1.1",
+    "control_title": "Swift Environment Protection",
+    "summary_own_words": "ضابط إلزامي: توضع البنية التحتية المحلية لسويفت في منطقة آمنة معزولة عن بيئة تقنية المعلومات العامة وعن الإنترنت، مع تقييد الاتصالات الواردة والصادرة وضبطها.",
+    "official_wording": false,
+    "where": "Swift Customer Security Controls Framework v2026, control 1.1 (full text requires a Swift login)",
+    "url": "https://www.swift.com/myswift/customer-security-programme-csp/security-controls"
+   },
+   {
+    "key": "SWIFT:2.9",
+    "framework": "SWIFT CSCF v2026",
+    "control_id": "SWIFT CSCF 2.9",
+    "control_title": "Transaction Business Controls",
+    "summary_own_words": "ضابط إلزامي: تقيّد الضوابط التجارية (مثل الحدود القصوى، وفحص العمليات خارج أوقات العمل والنشاط غير المعتاد، والمطابقة) معاملات سويفت بما هو متوقع ومُتحقق منه، لاكتشاف المدفوعات الاحتيالية أو إيقافها.",
+    "official_wording": false,
+    "where": "Swift Customer Security Controls Framework v2026, control 2.9 (full text requires a Swift login)",
+    "url": "https://www.swift.com/myswift/customer-security-programme-csp/security-controls"
+   },
+   {
+    "key": "ISO:A.8.22",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.8.22",
+    "control_title": "Segregation of networks",
+    "summary_own_words": "يُفصل بين مجموعات الخدمات والمستخدمين والأنظمة داخل الشبكة.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.22",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "CSF:PR.IR-01",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF PR.IR-01",
+    "control_title": "PROTECT function, subcategory PR.IR-01",
+    "summary_own_words": "تُحمى الشبكات والبيئات من الوصول والاستخدام المنطقي غير المصرح به.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   }
+  ],
+  "audit_question": "هل البنية التحتية لسويفت في منطقة آمنة معزولة عن تقنية المعلومات العامة، وهل توجد ضوابط تجارية على المعاملات، وهل قُدِّم الإقرار الأمني السنوي لسويفت (KYC-SA)؟",
+  "action_items": [
+   "مراجعة بنية المنطقة الآمنة لسويفت.",
+   "مراجعة أحدث إقرار KYC-SA وحالة كل ضابط فيه.",
+   "التحقق من حدود المعاملات وفحوصات العمليات خارج أوقات العمل والمطابقة اليومية.",
+   "التأكد من استخدام المشغلين لأجهزة مخصصة أو خوادم عبور."
+  ],
+  "risk": "High",
+  "urgency": "Immediate",
+  "risk_label": "عالية",
+  "urgency_label": "فوري",
+  "owner": "عمليات الخزينة + فريق أمن الشبكات",
+  "justification": "في سرقة بنك بنغلاديش عام 2016 استخدم المهاجمون بيئة سويفت المخترقة لدى البنك لسرقة نحو 81 مليون دولار أمريكي."
+ },
+ {
+  "id": 16,
+  "domain": "avm",
+  "domain_name": "إدارة الأصول والثغرات",
+  "domain_icon": "🛠️",
+  "tldr": "جرد الأصول",
+  "standards": [
+   {
+    "key": "PCI:12.5.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 12.5.1",
+    "control_title": "Requirement 12: Support Information Security with Organizational Policies and Programs",
+    "summary_own_words": "يُحتفظ بجرد محدَّث لمكونات النظام ضمن النطاق مع وصف لوظيفة كل منها.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 12.5.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:6.3.2",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 6.3.2",
+    "control_title": "Requirement 6: Develop and Maintain Secure Systems and Software",
+    "summary_own_words": "يُحتفظ بجرد للبرمجيات المخصصة ومكوناتها من الأطراف الخارجية لدعم إدارة الثغرات والتحديثات.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 6.3.2",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "ISO:A.5.9",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.5.9",
+    "control_title": "Inventory of information and other associated assets",
+    "summary_own_words": "يُعَد جرد للمعلومات والأصول المرتبطة بها مع تحديد مالكيها ويُحافَظ عليه.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.9",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "CSF:ID.AM-01",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF ID.AM-01",
+    "control_title": "IDENTIFY function, subcategory ID.AM-01",
+    "summary_own_words": "يُحافَظ على جرد الأجهزة التي تديرها المؤسسة.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   },
+   {
+    "key": "CSF:ID.AM-02",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF ID.AM-02",
+    "control_title": "IDENTIFY function, subcategory ID.AM-02",
+    "summary_own_words": "يُحافَظ على جرد البرمجيات والخدمات والأنظمة التي تديرها المؤسسة.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   }
+  ],
+  "audit_question": "هل يوجد جرد كامل ومحدَّث للأجهزة والبرمجيات والتطبيقات الداخلية، بما فيها أجهزة الصراف الآلي ونقاط البيع والأصول السحابية، مع مالك محدد لكل منها؟",
+  "action_items": [
+   "مقارنة الجرد بنتائج فحص اكتشاف الشبكة.",
+   "التحقق من أن لكل أصل مالكًا وتصنيفًا لدرجة أهميته.",
+   "البحث عن تقنيات غير معتمدة (تقنية المعلومات الخفية)."
+  ],
+  "risk": "Medium",
+  "urgency": "1–3 Months",
+  "risk_label": "متوسطة",
+  "urgency_label": "1–3 أشهر",
+  "owner": "عمليات تقنية المعلومات",
+  "justification": "لا يمكنك حماية أو تحديث أصول لا تعرف بوجودها."
+ },
+ {
+  "id": 17,
+  "domain": "avm",
+  "domain_name": "إدارة الأصول والثغرات",
+  "domain_icon": "🛠️",
+  "tldr": "إدارة التحديثات الأمنية",
+  "standards": [
+   {
+    "key": "PCI:6.3.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 6.3.1",
+    "control_title": "Requirement 6: Develop and Maintain Secure Systems and Software",
+    "summary_own_words": "تُحدَّد الثغرات الأمنية من مصادر معترف بها وتُصنَّف حسب الخطورة بحيث تُميَّز على الأقل الثغرات العالية والحرجة.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 6.3.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:6.3.3",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 6.3.3",
+    "control_title": "Requirement 6: Develop and Maintain Secure Systems and Software",
+    "summary_own_words": "تُثبَّت تحديثات الثغرات الحرجة خلال شهر واحد من صدورها، وباقي التحديثات خلال مدة تحددها الجهة بناءً على تقييم المخاطر.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 6.3.3",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "ISO:A.8.8",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.8.8",
+    "control_title": "Management of technical vulnerabilities",
+    "summary_own_words": "تُجمع المعلومات عن الثغرات التقنية ويُقيَّم مدى التعرض لها وتُتخذ الإجراءات اللازمة.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.8",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "CSF:PR.PS-02",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF PR.PS-02",
+    "control_title": "PROTECT function, subcategory PR.PS-02",
+    "summary_own_words": "تُصان البرمجيات وتُستبدل وتُزال بما يتناسب مع المخاطر.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   }
+  ],
+  "audit_question": "هل تُثبَّت تحديثات الثغرات الحرجة خلال شهر واحد من صدورها، وهل تُصنَّف الثغرات حسب المخاطر؟",
+  "action_items": [
+   "مراجعة تقرير الامتثال للتحديثات.",
+   "فحص عينة من الخوادم وأجهزة الصراف الآلي بحثًا عن تحديثات ناقصة.",
+   "البحث عن أنظمة تشغيل منتهية الدعم.",
+   "التأكد من توثيق الاستثناءات مع ضوابط تعويضية."
+  ],
+  "risk": "High",
+  "urgency": "Immediate",
+  "risk_label": "عالية",
+  "urgency_label": "فوري",
+  "owner": "عمليات تقنية المعلومات",
+  "justification": "معظم الهجمات الناجحة تستغل ثغرات معروفة لم تُحدَّث أبدًا."
+ },
+ {
+  "id": 18,
+  "domain": "avm",
+  "domain_name": "إدارة الأصول والثغرات",
+  "domain_icon": "🛠️",
+  "tldr": "فحص الثغرات",
+  "standards": [
+   {
+    "key": "PCI:11.3.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 11.3.1",
+    "control_title": "Requirement 11: Test Security of Systems and Networks Regularly",
+    "summary_own_words": "تُجرى فحوصات الثغرات الداخلية مرة على الأقل كل ثلاثة أشهر، وتُعالَج الثغرات العالية والحرجة ويُتأكد من ذلك بإعادة الفحص.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 11.3.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:11.3.2",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 11.3.2",
+    "control_title": "Requirement 11: Test Security of Systems and Networks Regularly",
+    "summary_own_words": "تُجرى فحوصات الثغرات الخارجية مرة على الأقل كل ثلاثة أشهر بواسطة جهة فحص معتمدة من مجلس PCI (ASV) مع نتائج ناجحة.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 11.3.2",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "ISO:A.8.8",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.8.8",
+    "control_title": "Management of technical vulnerabilities",
+    "summary_own_words": "تُجمع المعلومات عن الثغرات التقنية ويُقيَّم مدى التعرض لها وتُتخذ الإجراءات اللازمة.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.8",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "CSF:ID.RA-01",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF ID.RA-01",
+    "control_title": "IDENTIFY function, subcategory ID.RA-01",
+    "summary_own_words": "تُحدَّد الثغرات في الأصول ويُتحقق منها وتُسجَّل.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   }
+  ],
+  "audit_question": "هل تُجرى الفحوصات الداخلية مرة على الأقل كل ثلاثة أشهر، والفحوصات الخارجية كل ربع سنة بواسطة جهة فحص معتمدة من PCI (ASV)، مع إصلاح الثغرات العالية والحرجة وإعادة الفحص؟",
+  "action_items": [
+   "طلب تقارير الفحص لآخر 4 أرباع.",
+   "التأكد من نجاح فحوصات ASV في كل ربع.",
+   "مراجعة أدلة إعادة الفحص بعد الإصلاح.",
+   "التحقق من أن الفحوصات الداخلية تتم مع المصادقة."
+  ],
+  "risk": "High",
+  "urgency": "1–2 Weeks",
+  "risk_label": "عالية",
+  "urgency_label": "1–2 أسبوع",
+  "owner": "رئيس أمن المعلومات / إدارة الثغرات",
+  "justification": "الفحص المنتظم يكشف نقاط الضعف قبل أن يكتشفها المهاجمون."
+ },
+ {
+  "id": 19,
+  "domain": "avm",
+  "domain_name": "إدارة الأصول والثغرات",
+  "domain_icon": "🛠️",
+  "tldr": "اختبار الاختراق",
+  "standards": [
+   {
+    "key": "PCI:11.4.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 11.4.1",
+    "control_title": "Requirement 11: Test Security of Systems and Networks Regularly",
+    "summary_own_words": "توجد منهجية موثقة لاختبار الاختراق تغطي محيط بيئة البطاقات والأنظمة الحرجة، ينفذها مختبرون مؤهلون ومستقلون تنظيميًا.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 11.4.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:11.4.2",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 11.4.2",
+    "control_title": "Requirement 11: Test Security of Systems and Networks Regularly",
+    "summary_own_words": "يُجرى اختبار الاختراق الداخلي مرة على الأقل كل 12 شهرًا وبعد التغييرات الكبيرة.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 11.4.2",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:11.4.3",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 11.4.3",
+    "control_title": "Requirement 11: Test Security of Systems and Networks Regularly",
+    "summary_own_words": "يُجرى اختبار الاختراق الخارجي مرة على الأقل كل 12 شهرًا وبعد التغييرات الكبيرة.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 11.4.3",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "ISO:A.8.8",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.8.8",
+    "control_title": "Management of technical vulnerabilities",
+    "summary_own_words": "تُجمع المعلومات عن الثغرات التقنية ويُقيَّم مدى التعرض لها وتُتخذ الإجراءات اللازمة.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.8",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "CSF:ID.IM-02",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF ID.IM-02",
+    "control_title": "IDENTIFY function, subcategory ID.IM-02",
+    "summary_own_words": "تُحدَّد التحسينات من الاختبارات والتمارين الأمنية، بما فيها ما يُنفَّذ بالتنسيق مع الموردين والأطراف الخارجية المعنية.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   }
+  ],
+  "audit_question": "هل تُجرى اختبارات الاختراق الداخلية والخارجية مرة على الأقل كل 12 شهرًا وبعد التغييرات الكبيرة، بواسطة مختبرين مؤهلين ومستقلين، بما يشمل تطبيقات الخدمات المصرفية عبر الإنترنت والهاتف؟",
+  "action_items": [
+   "طلب آخر تقرير لاختبار الاختراق.",
+   "التحقق من معالجة الملاحظات وإعادة اختبارها.",
+   "التأكد من أن النطاق يشمل طبقة التطبيقات.",
+   "التأكد من استقلالية المختبرين ومؤهلاتهم."
+  ],
+  "risk": "Medium",
+  "urgency": "1–3 Months",
+  "risk_label": "متوسطة",
+  "urgency_label": "1–3 أشهر",
+  "owner": "رئيس أمن المعلومات (CISO)",
+  "justification": "اختبارات الاختراق تثبت ما إذا كانت الضوابط تصمد فعلًا أمام مهاجم حقيقي."
+ },
+ {
+  "id": 20,
+  "domain": "avm",
+  "domain_name": "إدارة الأصول والثغرات",
+  "domain_icon": "🛠️",
+  "tldr": "مكافحة البرمجيات الخبيثة / الكشف والاستجابة على الأجهزة الطرفية ومكافحة التصيد",
+  "standards": [
+   {
+    "key": "PCI:5.2.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 5.2.1",
+    "control_title": "Requirement 5: Protect All Systems and Networks from Malicious Software",
+    "summary_own_words": "يُثبَّت برنامج مكافحة البرمجيات الخبيثة على جميع مكونات النظام، باستثناء ما يثبت التقييم الدوري أنه غير معرَّض للخطر.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 5.2.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:5.3.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 5.3.1",
+    "control_title": "Requirement 5: Protect All Systems and Networks from Malicious Software",
+    "summary_own_words": "يُحافَظ على تحديث برنامج مكافحة البرمجيات الخبيثة عبر التحديث التلقائي.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 5.3.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:5.3.5",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 5.3.5",
+    "control_title": "Requirement 5: Protect All Systems and Networks from Malicious Software",
+    "summary_own_words": "لا يستطيع المستخدمون تعطيل برنامج مكافحة البرمجيات الخبيثة أو تعديله إلا باستثناء موثق ومعتمد من الإدارة ومحدد المدة.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 5.3.5",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:5.4.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 5.4.1",
+    "control_title": "Requirement 5: Protect All Systems and Networks from Malicious Software",
+    "summary_own_words": "توجد عمليات وآليات مؤتمتة لاكتشاف التصيد الاحتيالي وحماية الموظفين منه (إلزامي منذ 31 مارس 2025).",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 5.4.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "ISO:A.8.7",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.8.7",
+    "control_title": "Protection against malware",
+    "summary_own_words": "تُطبَّق الحماية من البرمجيات الخبيثة مدعومة بتوعية المستخدمين.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.7",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "CSF:DE.CM-09",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF DE.CM-09",
+    "control_title": "DETECT function, subcategory DE.CM-09",
+    "summary_own_words": "تُراقب الأجهزة والبرمجيات وبيئات التشغيل وبياناتها لاكتشاف الأحداث التي قد تكون ضارة.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   }
+  ],
+  "audit_question": "هل برنامج مكافحة البرمجيات الخبيثة أو حل الكشف والاستجابة على الأجهزة الطرفية (EDR) مثبت على جميع الأنظمة المعرضة للخطر ومحدَّث، وهل يتمتع البريد الإلكتروني بحماية من التصيد؟",
+  "action_items": [
+   "مقارنة تغطية EDR بجرد الأصول.",
+   "التحقق من تحديث البرامج والتواقيع.",
+   "التحقق من عدم قدرة المستخدمين على تعطيل الحماية.",
+   "فحص إعدادات SPF وDKIM وDMARC على نطاقات البريد الإلكتروني للبنك."
+  ],
+  "risk": "High",
+  "urgency": "1–2 Weeks",
+  "risk_label": "عالية",
+  "urgency_label": "1–2 أسبوع",
+  "owner": "مركز العمليات الأمنية + عمليات تقنية المعلومات",
+  "justification": "برامج الفدية وأحصنة طروادة المصرفية من أكبر التهديدات للبنوك."
+ },
+ {
+  "id": 21,
+  "domain": "avm",
+  "domain_name": "إدارة الأصول والثغرات",
+  "domain_icon": "🛠️",
+  "tldr": "التطوير الآمن وإدارة التغيير",
+  "standards": [
+   {
+    "key": "PCI:6.2.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 6.2.1",
+    "control_title": "Requirement 6: Develop and Maintain Secure Systems and Software",
+    "summary_own_words": "تُطوَّر البرمجيات المخصصة بشكل آمن وفق معايير القطاع، مع مراعاة الأمن في كل مرحلة من دورة الحياة.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 6.2.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:6.5.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 6.5.1",
+    "control_title": "Requirement 6: Develop and Maintain Secure Systems and Software",
+    "summary_own_words": "تتبع التغييرات على بيئة الإنتاج إجراءات موثقة: السبب والأثر، والاعتماد، والاختبار، وطريقة للعودة إلى حالة آمنة عند الفشل.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 6.5.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "ISO:A.8.25",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.8.25",
+    "control_title": "Secure development life cycle",
+    "summary_own_words": "توضع قواعد للتطوير الآمن للبرمجيات والأنظمة وتُطبَّق.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.25",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "ISO:A.8.28",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.8.28",
+    "control_title": "Secure coding",
+    "summary_own_words": "تُطبَّق مبادئ البرمجة الآمنة في تطوير البرمجيات.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.28",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "ISO:A.8.32",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.8.32",
+    "control_title": "Change management",
+    "summary_own_words": "تخضع التغييرات على مرافق وأنظمة معالجة المعلومات لإجراءات إدارة التغيير.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.32",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "CSF:PR.PS-06",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF PR.PS-06",
+    "control_title": "PROTECT function, subcategory PR.PS-06",
+    "summary_own_words": "تُدمج ممارسات التطوير الآمن للبرمجيات ويُراقب أداؤها طوال دورة حياة التطوير.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   }
+  ],
+  "audit_question": "هل تُبنى البرمجيات الداخلية مثل تطبيق الهاتف المصرفي وفق ممارسات البرمجة الآمنة ومراجعة الشيفرة، وهل تمر جميع التغييرات على بيئة الإنتاج عبر إدارة تغيير معتمدة؟",
+  "action_items": [
+   "مراجعة سجلات تدريب المطورين على البرمجة الآمنة.",
+   "مراجعة أدلة مراجعة الشيفرة والتحليل الثابت (SAST).",
+   "اختيار عينة من التغييرات على الإنتاج والتحقق من الاعتماد والاختبار وخطة التراجع."
+  ],
+  "risk": "Medium",
+  "urgency": "1–3 Months",
+  "risk_label": "متوسطة",
+  "urgency_label": "1–3 أشهر",
+  "owner": "تطوير التطبيقات",
+  "justification": "ثغرات الشيفرة المخصصة والتغييرات غير المضبوطة سبب رئيسي للاختراقات وانقطاع الخدمة."
+ },
+ {
+  "id": 22,
+  "domain": "dpe",
+  "domain_name": "حماية البيانات والتشفير",
+  "domain_icon": "🗝️",
+  "tldr": "تصنيف البيانات",
+  "standards": [
+   {
+    "key": "ISO:A.5.12",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.5.12",
+    "control_title": "Classification of information",
+    "summary_own_words": "تُصنَّف المعلومات وفق احتياجاتها الأمنية.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.12",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "ISO:A.5.13",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.5.13",
+    "control_title": "Labelling of information",
+    "summary_own_words": "توجد إجراءات لوسم المعلومات بما يتوافق مع نظام التصنيف.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.13",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "CSF:ID.AM-07",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF ID.AM-07",
+    "control_title": "IDENTIFY function, subcategory ID.AM-07",
+    "summary_own_words": "يُحافَظ على جرد للبيانات والبيانات الوصفية المرتبطة بها لأنواع البيانات المحددة.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   },
+   {
+    "key": "CSF:ID.AM-05",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF ID.AM-05",
+    "control_title": "IDENTIFY function, subcategory ID.AM-05",
+    "summary_own_words": "تُرتب الأصول حسب التصنيف والأهمية والموارد والأثر على رسالة المؤسسة.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   }
+  ],
+  "audit_question": "هل تُصنَّف بيانات العملاء والبنك (مثل: عامة، داخلية، سرية، مقيدة) وتُوسم، مع قواعد للتعامل مع كل مستوى؟",
+  "action_items": [
+   "مراجعة سياسة التصنيف.",
+   "إجراء فحص لاكتشاف أماكن تخزين بيانات العملاء والبطاقات.",
+   "التحقق من وسم الرسائل الإلكترونية والمستندات."
+  ],
+  "risk": "Medium",
+  "urgency": "1–3 Months",
+  "risk_label": "متوسطة",
+  "urgency_label": "1–3 أشهر",
+  "owner": "مسؤول حماية البيانات / حوكمة البيانات",
+  "justification": "لا يمكن حماية البيانات بشكل صحيح إلا بعد معرفة طبيعتها وأماكن وجودها."
+ },
+ {
+  "id": 23,
+  "domain": "dpe",
+  "domain_name": "حماية البيانات والتشفير",
+  "domain_icon": "🗝️",
+  "tldr": "تشفير البيانات المخزنة",
+  "standards": [
+   {
+    "key": "PCI:3.5.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 3.5.1",
+    "control_title": "Requirement 3: Protect Stored Account Data",
+    "summary_own_words": "يكون رقم البطاقة غير قابل للقراءة أينما خُزّن، باستخدام تشفير قوي مع إدارة المفاتيح، أو الاستبدال برموز، أو الاقتطاع، أو التجزئة بمفتاح.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 3.5.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "ISO:A.8.24",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.8.24",
+    "control_title": "Use of cryptography",
+    "summary_own_words": "تُحدَّد قواعد استخدام التشفير، بما في ذلك إدارة المفاتيح، وتُطبَّق.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.24",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "CSF:PR.DS-01",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF PR.DS-01",
+    "control_title": "PROTECT function, subcategory PR.DS-01",
+    "summary_own_words": "تُحمى سرية البيانات المخزنة وسلامتها وتوافرها.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   }
+  ],
+  "audit_question": "هل أرقام البطاقات (PAN) وبيانات العملاء الحساسة الأخرى غير قابلة للقراءة أينما خُزّنت (قواعد البيانات، النسخ الاحتياطية، السجلات) عبر التشفير أو الاستبدال برموز أو التجزئة أو الاقتطاع؟",
+  "action_items": [
+   "التحقق من تشفير قواعد البيانات أو استبدال الأرقام برموز.",
+   "فحص النسخ الاحتياطية والسجلات بحثًا عن أرقام بطاقات بنص واضح.",
+   "التحقق من تشفير الأقراص بالكامل على الحواسيب المحمولة."
+  ],
+  "risk": "High",
+  "urgency": "Immediate",
+  "risk_label": "عالية",
+  "urgency_label": "فوري",
+  "owner": "مسؤول حماية البيانات + عمليات تقنية المعلومات",
+  "justification": "إذا اختُرقت الأنظمة فإن البيانات المشفرة عديمة الفائدة للمهاجم."
+ },
+ {
+  "id": 24,
+  "domain": "dpe",
+  "domain_name": "حماية البيانات والتشفير",
+  "domain_icon": "🗝️",
+  "tldr": "تشفير البيانات أثناء النقل",
+  "standards": [
+   {
+    "key": "PCI:4.2.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 4.2.1",
+    "control_title": "Requirement 4: Protect Cardholder Data with Strong Cryptography During Transmission",
+    "summary_own_words": "يحمي التشفير القوي رقم البطاقة أثناء انتقاله عبر الشبكات العامة: مفاتيح وشهادات موثوقة فقط، ولا إصدارات غير آمنة من البروتوكولات، وشهادات صالحة.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 4.2.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "ISO:A.8.24",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.8.24",
+    "control_title": "Use of cryptography",
+    "summary_own_words": "تُحدَّد قواعد استخدام التشفير، بما في ذلك إدارة المفاتيح، وتُطبَّق.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.24",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "ISO:A.5.14",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.5.14",
+    "control_title": "Information transfer",
+    "summary_own_words": "توجد قواعد أو إجراءات أو اتفاقيات لحماية المعلومات المنقولة داخل المؤسسة ومع الأطراف الخارجية.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.14",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "CSF:PR.DS-02",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF PR.DS-02",
+    "control_title": "PROTECT function, subcategory PR.DS-02",
+    "summary_own_words": "تُحمى سرية البيانات أثناء النقل وسلامتها وتوافرها.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   }
+  ],
+  "audit_question": "هل تُشفَّر البيانات الحساسة أثناء النقل بتشفير قوي (مثل TLS 1.2 أو أحدث)، مع تعطيل البروتوكولات الضعيفة وصلاحية الشهادات؟",
+  "action_items": [
+   "إجراء فحص TLS للأنظمة المكشوفة للإنترنت.",
+   "فحص الروابط الداخلية مثل الربط بين الصراف الآلي والمحوّل وبين الفروع ومركز البيانات.",
+   "مراجعة جرد الشهادات وتواريخ انتهائها."
+  ],
+  "risk": "High",
+  "urgency": "1–2 Weeks",
+  "risk_label": "عالية",
+  "urgency_label": "1–2 أسبوع",
+  "owner": "فريق أمن الشبكات",
+  "justification": "يمكن اعتراض حركة المرور غير المشفرة لسرقة بيانات الدخول وبيانات البطاقات."
+ },
+ {
+  "id": 25,
+  "domain": "dpe",
+  "domain_name": "حماية البيانات والتشفير",
+  "domain_icon": "🗝️",
+  "tldr": "إدارة مفاتيح التشفير",
+  "standards": [
+   {
+    "key": "PCI:3.6.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 3.6.1",
+    "control_title": "Requirement 3: Protect Stored Account Data",
+    "summary_own_words": "توجد إجراءات لحماية مفاتيح التشفير التي تحمي بيانات الحساب المخزنة من الكشف وسوء الاستخدام (عدد قليل من الأمناء، ومفاتيح تشفير مفاتيح منفصلة، ومواقع تخزين محدودة).",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 3.6.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:3.7.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 3.7.1",
+    "control_title": "Requirement 3: Protect Stored Account Data",
+    "summary_own_words": "تشمل إجراءات إدارة المفاتيح توليد مفاتيح تشفير قوية.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 3.7.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:3.7.2",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 3.7.2",
+    "control_title": "Requirement 3: Protect Stored Account Data",
+    "summary_own_words": "تشمل إجراءات إدارة المفاتيح توزيع المفاتيح بشكل آمن.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 3.7.2",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:3.7.3",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 3.7.3",
+    "control_title": "Requirement 3: Protect Stored Account Data",
+    "summary_own_words": "تشمل إجراءات إدارة المفاتيح تخزين المفاتيح بشكل آمن.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 3.7.3",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:3.7.4",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 3.7.4",
+    "control_title": "Requirement 3: Protect Stored Account Data",
+    "summary_own_words": "تُغيَّر المفاتيح عند انتهاء فترة صلاحيتها المحددة.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 3.7.4",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:3.7.5",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 3.7.5",
+    "control_title": "Requirement 3: Protect Stored Account Data",
+    "summary_own_words": "تُسحب المفاتيح أو تُستبدل أو تُتلف عند انتهاء صلاحيتها أو ضعفها أو الاشتباه في اختراقها، ولا تُستخدم المفاتيح المسحوبة للتشفير.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 3.7.5",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:3.7.6",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 3.7.6",
+    "control_title": "Requirement 3: Protect Stored Account Data",
+    "summary_own_words": "تُنفَّذ العمليات اليدوية على المفاتيح بنص واضح وفق مبدأي تقسيم المعرفة والرقابة الثنائية.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 3.7.6",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "ISO:A.8.24",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.8.24",
+    "control_title": "Use of cryptography",
+    "summary_own_words": "تُحدَّد قواعد استخدام التشفير، بما في ذلك إدارة المفاتيح، وتُطبَّق.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.24",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "CSF:PR.DS-01",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF PR.DS-01",
+    "control_title": "PROTECT function, subcategory PR.DS-01",
+    "summary_own_words": "تُحمى سرية البيانات المخزنة وسلامتها وتوافرها.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   }
+  ],
+  "audit_question": "هل تُولَّد مفاتيح التشفير وتُخزَّن وتُغيَّر وتُسحب وفق إجراءات موثقة، باستخدام وحدات أمن الأجهزة (HSM) وتقسيم المعرفة والرقابة الثنائية في العمليات اليدوية على المفاتيح؟",
+  "action_items": [
+   "مراجعة إجراءات إدارة المفاتيح.",
+   "التأكد من استخدام وحدات HSM لتخزين المفاتيح.",
+   "مراجعة فترات صلاحية المفاتيح وسجلات تغييرها.",
+   "مراجعة قائمة أمناء المفاتيح."
+  ],
+  "risk": "High",
+  "urgency": "1–3 Months",
+  "risk_label": "عالية",
+  "urgency_label": "1–3 أشهر",
+  "owner": "رئيس أمن المعلومات + عمليات تقنية المعلومات",
+  "justification": "قوة التشفير مرهونة بحماية مفاتيحه."
+ },
+ {
+  "id": 26,
+  "domain": "dpe",
+  "domain_name": "حماية البيانات والتشفير",
+  "domain_icon": "🗝️",
+  "tldr": "الاحتفاظ بالبيانات وبيانات المصادقة الحساسة",
+  "standards": [
+   {
+    "key": "PCI:3.2.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 3.2.1",
+    "control_title": "Requirement 3: Protect Stored Account Data",
+    "summary_own_words": "يُقلَّل تخزين بيانات الحساب إلى الحد الأدنى عبر قواعد للاحتفاظ والإتلاف، مع التحقق مرة على الأقل كل ثلاثة أشهر من الحذف الآمن للبيانات المنتهية.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 3.2.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:3.3.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 3.3.1",
+    "control_title": "Requirement 3: Protect Stored Account Data",
+    "summary_own_words": "لا يُحتفظ ببيانات المصادقة الحساسة (بيانات الشريط كاملة، رمز التحقق، الرقم السري) بعد التفويض حتى لو كانت مشفرة.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 3.3.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "ISO:A.8.10",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.8.10",
+    "control_title": "Information deletion",
+    "summary_own_words": "تُحذف المعلومات عند انتهاء الحاجة إليها.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.10",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "CSF:PR.DS-01",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF PR.DS-01",
+    "control_title": "PROTECT function, subcategory PR.DS-01",
+    "summary_own_words": "تُحمى سرية البيانات المخزنة وسلامتها وتوافرها.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   }
+  ],
+  "audit_question": "هل يُحتفظ بالبيانات للمدة اللازمة فقط ثم تُحذف بأمان، وهل يُمنع تخزين بيانات المصادقة الحساسة (CVV، بيانات الشريط كاملة، الرقم السري) بعد التفويض؟",
+  "action_items": [
+   "مراجعة جدول الاحتفاظ بالبيانات.",
+   "التحقق من تشغيل عملية حذف مرة على الأقل كل ثلاثة أشهر.",
+   "الفحص بحثًا عن قيم CVV أو بيانات شريط مخزنة.",
+   "التحقق من الإتلاف الآمن للوسائط القديمة."
+  ],
+  "risk": "High",
+  "urgency": "Immediate",
+  "risk_label": "عالية",
+  "urgency_label": "فوري",
+  "owner": "مسؤول حماية البيانات / حوكمة البيانات",
+  "justification": "تخزين CVV أو بيانات الشريط يمكّن المهاجم من استنساخ البطاقات مباشرة."
+ },
+ {
+  "id": 27,
+  "domain": "dpe",
+  "domain_name": "حماية البيانات والتشفير",
+  "domain_icon": "🗝️",
+  "tldr": "تقنيع أرقام البطاقات ومنع تسرب البيانات (DLP)",
+  "standards": [
+   {
+    "key": "PCI:3.4.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 3.4.1",
+    "control_title": "Requirement 3: Protect Stored Account Data",
+    "summary_own_words": "يُقنَّع رقم البطاقة (PAN) عند عرضه، فلا يظهر أكثر من رقم الجهة المصدرة (BIN) وآخر أربعة أرقام إلا لمن لديه حاجة عمل موثقة.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 3.4.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "ISO:A.8.11",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.8.11",
+    "control_title": "Data masking",
+    "summary_own_words": "يُستخدم تقنيع البيانات وفق سياسة التحكم في الوصول واحتياجات العمل.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.11",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "ISO:A.8.12",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.8.12",
+    "control_title": "Data leakage prevention",
+    "summary_own_words": "تُطبَّق تدابير لمنع تسرب المعلومات الحساسة من الأنظمة والشبكات والأجهزة.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.12",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "CSF:PR.DS-01",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF PR.DS-01",
+    "control_title": "PROTECT function, subcategory PR.DS-01",
+    "summary_own_words": "تُحمى سرية البيانات المخزنة وسلامتها وتوافرها.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   }
+  ],
+  "audit_question": "هل تُقنَّع أرقام البطاقات على الشاشات والتقارير (فلا يظهر أكثر من رقم الجهة المصدرة BIN وآخر أربعة أرقام) ما لم توجد حاجة عمل، وهل تمنع ضوابط منع التسرب خروج بيانات العملاء عبر البريد أو وحدات USB أو السحابة؟",
+  "action_items": [
+   "فحص شاشات تطبيقات مركز الاتصال للتأكد من التقنيع.",
+   "مراجعة سياسات منع التسرب وتنبيهاتها.",
+   "اختبار القيود على وحدات USB.",
+   "محاولة إرسال رقم بطاقة تجريبي بالبريد إلى خارج البنك للتأكد من منعه."
+  ],
+  "risk": "Medium",
+  "urgency": "1–3 Months",
+  "risk_label": "متوسطة",
+  "urgency_label": "1–3 أشهر",
+  "owner": "مسؤول حماية البيانات + مركز العمليات الأمنية",
+  "justification": "التقنيع ومنع التسرب يقللان خطر تسرب البيانات عبر الموظفين أو عن طريق الخطأ."
+ },
+ {
+  "id": 28,
+  "domain": "log",
+  "domain_name": "التسجيل والمراقبة والكشف",
+  "domain_icon": "📈",
+  "tldr": "سجلات التدقيق",
+  "standards": [
+   {
+    "key": "PCI:10.2.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 10.2.1",
+    "control_title": "Requirement 10: Log and Monitor All Access",
+    "summary_own_words": "تكون سجلات التدقيق مفعّلة وتعمل على جميع مكونات النظام وبيانات حاملي البطاقات.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 10.2.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:10.3.2",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 10.3.2",
+    "control_title": "Requirement 10: Log and Monitor All Access",
+    "summary_own_words": "تُحمى ملفات سجلات التدقيق بحيث لا يستطيع الأفراد تعديلها.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 10.3.2",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:10.5.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 10.5.1",
+    "control_title": "Requirement 10: Log and Monitor All Access",
+    "summary_own_words": "يُحتفظ بسجلات التدقيق 12 شهرًا على الأقل، مع إتاحة آخر ثلاثة أشهر فورًا.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 10.5.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:10.6.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 10.6.1",
+    "control_title": "Requirement 10: Log and Monitor All Access",
+    "summary_own_words": "تُزامَن ساعات الأنظمة باستخدام تقنية مزامنة الوقت.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 10.6.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "ISO:A.8.15",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.8.15",
+    "control_title": "Logging",
+    "summary_own_words": "تُنتج سجلات الأنشطة والاستثناءات والأحداث وتُخزَّن وتُحمى وتُحلَّل.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.15",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "ISO:A.8.17",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.8.17",
+    "control_title": "Clock synchronization",
+    "summary_own_words": "تُزامَن ساعات الأنظمة مع مصادر وقت معتمدة.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.17",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "CSF:PR.PS-04",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF PR.PS-04",
+    "control_title": "PROTECT function, subcategory PR.PS-04",
+    "summary_own_words": "تُنشأ السجلات وتُتاح للمراقبة المستمرة.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   }
+  ],
+  "audit_question": "هل سجلات التدقيق مفعّلة على جميع الأنظمة الحرجة، ومحمية من التعديل، ومتزامنة زمنيًا، ويُحتفظ بها 12 شهرًا على الأقل (مع إتاحة آخر 3 أشهر فورًا)؟",
+  "action_items": [
+   "فحص عينة من الأنظمة للتأكد من تفعيل التسجيل.",
+   "التحقق من تجميع السجلات مركزيًا وحمايتها من العبث.",
+   "التحقق من مزامنة الوقت عبر NTP.",
+   "مراجعة إعدادات الاحتفاظ."
+  ],
+  "risk": "High",
+  "urgency": "1–2 Weeks",
+  "risk_label": "عالية",
+  "urgency_label": "1–2 أسبوع",
+  "owner": "مركز العمليات الأمنية + عمليات تقنية المعلومات",
+  "justification": "بدون سجلات موثوقة لا يمكن التحقيق في الاحتيال أو الاختراقات أو إثبات ما حدث."
+ },
+ {
+  "id": 29,
+  "domain": "log",
+  "domain_name": "التسجيل والمراقبة والكشف",
+  "domain_icon": "📈",
+  "tldr": "مراجعة السجلات / نظام SIEM / مركز العمليات الأمنية",
+  "standards": [
+   {
+    "key": "PCI:10.4.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 10.4.1",
+    "control_title": "Requirement 10: Log and Monitor All Access",
+    "summary_own_words": "تُراجع الأحداث الأمنية وسجلات الأنظمة الحرجة وأنظمة بيئة البطاقات مرة يوميًا على الأقل.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 10.4.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:10.4.1.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 10.4.1.1",
+    "control_title": "Requirement 10: Log and Monitor All Access",
+    "summary_own_words": "تُستخدم آليات مؤتمتة لمراجعة سجلات التدقيق (إلزامي منذ 31 مارس 2025).",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 10.4.1.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "ISO:A.8.16",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.8.16",
+    "control_title": "Monitoring activities",
+    "summary_own_words": "تُراقب الشبكات والأنظمة والتطبيقات لرصد السلوك غير الطبيعي.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.16",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "CSF:DE.AE-02",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF DE.AE-02",
+    "control_title": "DETECT function, subcategory DE.AE-02",
+    "summary_own_words": "تُحلَّل الأحداث التي قد تكون ضارة لفهم الأنشطة المرتبطة بها بشكل أفضل.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   },
+   {
+    "key": "CSF:DE.AE-03",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF DE.AE-03",
+    "control_title": "DETECT function, subcategory DE.AE-03",
+    "summary_own_words": "تُربط المعلومات من مصادر متعددة.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   }
+  ],
+  "audit_question": "هل تُراجع السجلات الأمنية يوميًا على الأقل باستخدام أدوات مؤتمتة (SIEM)، مع مركز عمليات أمنية (SOC) يعمل على مدار الساعة وإجراءات تصعيد محددة؟",
+  "action_items": [
+   "التحقق من الأنظمة التي ترسل سجلاتها إلى SIEM.",
+   "مراجعة حالات الكشف (مثل إساءة استخدام الصلاحيات المميزة، والنشاط غير المعتاد على سويفت).",
+   "مراجعة أزمنة الاستجابة للتنبيهات.",
+   "اختيار عينة من التنبيهات التي تمت معالجتها وتتبعها حتى الإغلاق."
+  ],
+  "risk": "High",
+  "urgency": "1–2 Weeks",
+  "risk_label": "عالية",
+  "urgency_label": "1–2 أسبوع",
+  "owner": "مركز العمليات الأمنية (SOC)",
+  "justification": "كلما اكتُشف الهجوم أسرع قلّت الخسائر في الأموال والبيانات."
+ },
+ {
+  "id": 30,
+  "domain": "log",
+  "domain_name": "التسجيل والمراقبة والكشف",
+  "domain_icon": "📈",
+  "tldr": "كشف التسلل ومراقبة سلامة الملفات",
+  "standards": [
+   {
+    "key": "PCI:11.5.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 11.5.1",
+    "control_title": "Requirement 11: Test Security of Systems and Networks Regularly",
+    "summary_own_words": "تراقب أنظمة كشف/منع التسلل كل حركة المرور عند محيط بيئة البطاقات والنقاط الحرجة وتنبّه الموظفين عند الاشتباه في اختراق.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 11.5.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:11.5.2",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 11.5.2",
+    "control_title": "Requirement 11: Test Security of Systems and Networks Regularly",
+    "summary_own_words": "تنبّه آلية لاكتشاف التغيير (مثل مراقبة سلامة الملفات) عند حدوث تغييرات غير مصرح بها في الملفات الحرجة، وتقارنها مرة أسبوعيًا على الأقل.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 11.5.2",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "ISO:A.8.16",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.8.16",
+    "control_title": "Monitoring activities",
+    "summary_own_words": "تُراقب الشبكات والأنظمة والتطبيقات لرصد السلوك غير الطبيعي.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.16",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "CSF:DE.CM-01",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF DE.CM-01",
+    "control_title": "DETECT function, subcategory DE.CM-01",
+    "summary_own_words": "تُراقب الشبكات وخدماتها لاكتشاف الأحداث التي قد تكون ضارة.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   }
+  ],
+  "audit_question": "هل أنظمة كشف ومنع التسلل (IDS/IPS) مثبتة عند حافة بيئة بيانات حاملي البطاقات والنقاط الحرجة الأخرى، وهل توجد مراقبة لسلامة الملفات الحرجة (FIM) مع مقارنة أسبوعية على الأقل؟",
+  "action_items": [
+   "التحقق من مواقع مستشعرات IDS/IPS على مخطط الشبكة.",
+   "التأكد من تحديث التواقيع.",
+   "التأكد من أن مراقبة سلامة الملفات تغطي خوادم النظام المصرفي الرئيسي والمدفوعات.",
+   "التأكد من وصول تنبيهات IDS/IPS وFIM إلى مركز العمليات الأمنية."
+  ],
+  "risk": "High",
+  "urgency": "1–2 Weeks",
+  "risk_label": "عالية",
+  "urgency_label": "1–2 أسبوع",
+  "owner": "مركز العمليات الأمنية + فريق أمن الشبكات",
+  "justification": "يكشف المهاجمين المتنقلين داخل الشبكة والتغييرات غير المصرح بها على الأنظمة."
+ },
+ {
+  "id": 31,
+  "domain": "irb",
+  "domain_name": "الاستجابة للحوادث واستمرارية الأعمال",
+  "domain_icon": "🚨",
+  "tldr": "خطة الاستجابة للحوادث واختبارها",
+  "standards": [
+   {
+    "key": "PCI:12.10.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 12.10.1",
+    "control_title": "Requirement 12: Support Information Security with Organizational Policies and Programs",
+    "summary_own_words": "توجد خطة استجابة للحوادث جاهزة للتفعيل تغطي الأدوار والتواصل (بما في ذلك شبكات البطاقات والجهات المحصّلة) والاحتواء والتعافي والنسخ الاحتياطي والإبلاغ القانوني وجميع المكونات الحرجة.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 12.10.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:12.10.2",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 12.10.2",
+    "control_title": "Requirement 12: Support Information Security with Organizational Policies and Programs",
+    "summary_own_words": "تُراجع خطة الاستجابة للحوادث وتُحدَّث وتُختبر مرة على الأقل كل 12 شهرًا.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 12.10.2",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:12.10.6",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 12.10.6",
+    "control_title": "Requirement 12: Support Information Security with Organizational Policies and Programs",
+    "summary_own_words": "تُحدَّث خطة الاستجابة للحوادث بناءً على الدروس المستفادة والتطورات في القطاع.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 12.10.6",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "ISO:A.5.24",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.5.24",
+    "control_title": "Information security incident management planning and preparation",
+    "summary_own_words": "تُخطَّط عمليات إدارة الحوادث وأدوارها ومسؤولياتها وتُعمَّم.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.24",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "ISO:A.5.26",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.5.26",
+    "control_title": "Response to information security incidents",
+    "summary_own_words": "يُتعامل مع الحوادث وفق إجراءات موثقة.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.26",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "ISO:A.5.27",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.5.27",
+    "control_title": "Learning from information security incidents",
+    "summary_own_words": "تُستخدم الدروس المستفادة من الحوادث لتعزيز الضوابط.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.27",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "CSF:RS.MA-01",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF RS.MA-01",
+    "control_title": "RESPOND function, subcategory RS.MA-01",
+    "summary_own_words": "تُنفَّذ خطة الاستجابة للحوادث بالتنسيق مع الأطراف الخارجية المعنية بمجرد إعلان الحادث.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   },
+   {
+    "key": "CSF:ID.IM-04",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF ID.IM-04",
+    "control_title": "IDENTIFY function, subcategory ID.IM-04",
+    "summary_own_words": "توضع خطط الاستجابة للحوادث وخطط الأمن السيبراني الأخرى المؤثرة على العمليات وتُعمَّم ويُحافَظ عليها وتُحسَّن.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   }
+  ],
+  "audit_question": "هل توجد خطة موثقة للاستجابة للحوادث تتضمن الأدوار وأدلة التشغيل (برامج الفدية، تسرب البيانات، التحويلات الاحتيالية)، وتُختبر مرة على الأقل كل 12 شهرًا وتُحدَّث بالدروس المستفادة؟",
+  "action_items": [
+   "مراجعة الخطة وأدلة التشغيل.",
+   "مراجعة تقرير آخر تمرين محاكاة نظري.",
+   "التحقق من تحديث قائمة جهات الاتصال.",
+   "التأكد من إدراج الدروس المستفادة في الخطة."
+  ],
+  "risk": "High",
+  "urgency": "1–2 Weeks",
+  "risk_label": "عالية",
+  "urgency_label": "1–2 أسبوع",
+  "owner": "رئيس أمن المعلومات + مركز العمليات الأمنية",
+  "justification": "الخطة غير المختبرة تميل إلى الفشل في الأزمات الحقيقية، مما يزيد الخسائر ومدة التوقف."
+ },
+ {
+  "id": 32,
+  "domain": "irb",
+  "domain_name": "الاستجابة للحوادث واستمرارية الأعمال",
+  "domain_icon": "🚨",
+  "tldr": "الإخطار بالحوادث",
+  "standards": [
+   {
+    "key": "ISO:A.5.24",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.5.24",
+    "control_title": "Information security incident management planning and preparation",
+    "summary_own_words": "تُخطَّط عمليات إدارة الحوادث وأدوارها ومسؤولياتها وتُعمَّم.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.24",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "ISO:A.5.31",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.5.31",
+    "control_title": "Legal, statutory, regulatory and contractual requirements",
+    "summary_own_words": "تُحدَّد المتطلبات الأمنية القانونية والتنظيمية والتعاقدية ذات الصلة وتُوثَّق وتُحدَّث.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.31",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "ISO:A.6.8",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.6.8",
+    "control_title": "Information security event reporting",
+    "summary_own_words": "تتوفر للموظفين وسيلة للإبلاغ السريع عن الأحداث الأمنية الملحوظة أو المشتبه بها عبر القنوات المناسبة.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 6.8",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "CSF:RS.CO-02",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF RS.CO-02",
+    "control_title": "RESPOND function, subcategory RS.CO-02",
+    "summary_own_words": "يُخطَر أصحاب المصلحة الداخليون والخارجيون بالحوادث.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   },
+   {
+    "key": "CSF:RS.CO-03",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF RS.CO-03",
+    "control_title": "RESPOND function, subcategory RS.CO-03",
+    "summary_own_words": "تُشارَك المعلومات مع أصحاب المصلحة الداخليين والخارجيين المحددين.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   },
+   {
+    "key": "PCI:12.10.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 12.10.1",
+    "control_title": "Requirement 12: Support Information Security with Organizational Policies and Programs",
+    "summary_own_words": "توجد خطة استجابة للحوادث جاهزة للتفعيل تغطي الأدوار والتواصل (بما في ذلك شبكات البطاقات والجهات المحصّلة) والاحتواء والتعافي والنسخ الاحتياطي والإبلاغ القانوني وجميع المكونات الحرجة.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 12.10.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   }
+  ],
+  "audit_question": "هل توجد إجراءات لإخطار البنك المركزي والجهات الرقابية وشبكات البطاقات وجهات إنفاذ القانون والعملاء المتأثرين ضمن المهل المطلوبة، وهل يستطيع الموظفون الإبلاغ بسهولة عن الحوادث المشتبه بها؟",
+  "action_items": [
+   "التأكد من توثيق مهل الإخطار الرقابية بالتنسيق مع الشؤون القانونية.",
+   "مراجعة نماذج التواصل.",
+   "اختبار قناة الإبلاغ الداخلية عن الحوادث."
+  ],
+  "risk": "High",
+  "urgency": "1–2 Weeks",
+  "risk_label": "عالية",
+  "urgency_label": "1–2 أسبوع",
+  "owner": "رئيس أمن المعلومات + الشؤون القانونية والامتثال",
+  "justification": "الإخطار المتأخر قد يجلب عقوبات تنظيمية وأضرارًا جسيمة بالسمعة."
+ },
+ {
+  "id": 33,
+  "domain": "irb",
+  "domain_name": "الاستجابة للحوادث واستمرارية الأعمال",
+  "domain_icon": "🚨",
+  "tldr": "النسخ الاحتياطي",
+  "standards": [
+   {
+    "key": "ISO:A.8.13",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.8.13",
+    "control_title": "Information backup",
+    "summary_own_words": "يُحتفظ بنسخ احتياطية من المعلومات والبرمجيات والأنظمة وتُختبر بانتظام.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 8.13",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "CSF:PR.DS-11",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF PR.DS-11",
+    "control_title": "PROTECT function, subcategory PR.DS-11",
+    "summary_own_words": "تُنشأ نسخ احتياطية من البيانات وتُحمى ويُحافَظ عليها وتُختبر.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   },
+   {
+    "key": "CSF:RC.RP-03",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF RC.RP-03",
+    "control_title": "RECOVER function, subcategory RC.RP-03",
+    "summary_own_words": "يُتحقق من سلامة النسخ الاحتياطية وأصول الاستعادة الأخرى قبل استخدامها في الاستعادة.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   },
+   {
+    "key": "PCI:9.4.1.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 9.4.1.1",
+    "control_title": "Requirement 9: Restrict Physical Access to Cardholder Data",
+    "summary_own_words": "تُخزَّن النسخ الاحتياطية غير المتصلة التي تحتوي بيانات حاملي البطاقات في مكان آمن.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 9.4.1.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   }
+  ],
+  "audit_question": "هل تُنسخ الأنظمة الحرجة احتياطيًا بانتظام، مع نسخة واحدة على الأقل غير متصلة أو غير قابلة للتعديل ومشفرة، وهل تُختبر عمليات الاستعادة؟",
+  "action_items": [
+   "مقارنة جدول النسخ الاحتياطي بأهداف نقطة الاستعادة (RPO).",
+   "التحقق من وجود نسخة غير متصلة أو غير قابلة للتعديل.",
+   "مراجعة آخر اختبار للاستعادة.",
+   "التحقق من تشفير النسخ الاحتياطية وتقييد الوصول إليها."
+  ],
+  "risk": "High",
+  "urgency": "Immediate",
+  "risk_label": "عالية",
+  "urgency_label": "فوري",
+  "owner": "عمليات تقنية المعلومات",
+  "justification": "النسخ الاحتياطية هي خط الدفاع الأخير ضد برامج الفدية."
+ },
+ {
+  "id": 34,
+  "domain": "irb",
+  "domain_name": "الاستجابة للحوادث واستمرارية الأعمال",
+  "domain_icon": "🚨",
+  "tldr": "استمرارية الأعمال والتعافي من الكوارث",
+  "standards": [
+   {
+    "key": "ISO:A.5.29",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.5.29",
+    "control_title": "Information security during disruption",
+    "summary_own_words": "تخطط المؤسسة للحفاظ على المستوى المناسب من الأمن أثناء الاضطرابات.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.29",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "ISO:A.5.30",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.5.30",
+    "control_title": "ICT readiness for business continuity",
+    "summary_own_words": "تُخطَّط جاهزية تقنية المعلومات والاتصالات لاستمرارية الأعمال وتُنفَّذ وتُحافَظ عليها وتُختبر.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.30",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "CSF:PR.IR-03",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF PR.IR-03",
+    "control_title": "PROTECT function, subcategory PR.IR-03",
+    "summary_own_words": "تُطبَّق آليات لتحقيق متطلبات المرونة في الظروف العادية والمعاكسة.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   },
+   {
+    "key": "CSF:RC.RP-01",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF RC.RP-01",
+    "control_title": "RECOVER function, subcategory RC.RP-01",
+    "summary_own_words": "يُنفَّذ الجزء الخاص بالتعافي من خطة الاستجابة للحوادث بمجرد بدئه من عملية الاستجابة.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   }
+  ],
+  "audit_question": "هل توجد خطط لاستمرارية الأعمال والتعافي من الكوارث، مع أهداف زمن الاستعادة ونقطة الاستعادة (RTO/RPO) للخدمات المصرفية الحرجة، وموقع للتعافي، واختبار سنوي على الأقل؟",
+  "action_items": [
+   "مراجعة تحليل أثر الأعمال (BIA).",
+   "مراجعة تقارير اختبار التعافي من الكوارث.",
+   "التحقق من قدرة النظام المصرفي الرئيسي على التحول إلى موقع التعافي."
+  ],
+  "risk": "High",
+  "urgency": "1–3 Months",
+  "risk_label": "عالية",
+  "urgency_label": "1–3 أشهر",
+  "owner": "إدارة استمرارية الأعمال + عمليات تقنية المعلومات",
+  "justification": "يعتمد العملاء والاقتصاد على الخدمات المصرفية، والانقطاعات الطويلة غير مقبولة."
+ },
+ {
+  "id": 35,
+  "domain": "vsc",
+  "domain_name": "مخاطر الموردين وسلسلة التوريد",
+  "domain_icon": "🤝",
+  "tldr": "جرد الموردين والفحص النافي للجهالة",
+  "standards": [
+   {
+    "key": "PCI:12.8.1",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 12.8.1",
+    "control_title": "Requirement 12: Support Information Security with Organizational Policies and Programs",
+    "summary_own_words": "يُحتفظ بقائمة بجميع مقدمي الخدمات الخارجيين الذين يتعاملون مع بيانات الحساب أو قد يؤثرون عليها، مع وصف لكل خدمة.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 12.8.1",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:12.8.3",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 12.8.3",
+    "control_title": "Requirement 12: Support Information Security with Organizational Policies and Programs",
+    "summary_own_words": "توجد عملية معتمدة للتعاقد مع مقدمي الخدمات تشمل الفحص النافي للجهالة.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 12.8.3",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "ISO:A.5.19",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.5.19",
+    "control_title": "Information security in supplier relationships",
+    "summary_own_words": "توجد عمليات لإدارة المخاطر الأمنية الناتجة عن استخدام منتجات الموردين وخدماتهم.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.19",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "CSF:GV.SC-04",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF GV.SC-04",
+    "control_title": "GOVERN function, subcategory GV.SC-04",
+    "summary_own_words": "الموردون معروفون ومرتبون حسب أهميتهم.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   },
+   {
+    "key": "CSF:GV.SC-06",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF GV.SC-06",
+    "control_title": "GOVERN function, subcategory GV.SC-06",
+    "summary_own_words": "يُجرى التخطيط والفحص النافي للجهالة لتقليل المخاطر قبل الدخول في علاقات رسمية مع الموردين أو الأطراف الخارجية.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   }
+  ],
+  "audit_question": "هل تحتفظون بقائمة بجميع الأطراف الخارجية التي تصل إلى بيانات البنك أو العملاء أو تخزنها أو تعالجها، مرتبة حسب الأهمية، مع فحص أمني نافٍ للجهالة قبل التعاقد؟",
+  "action_items": [
+   "مراجعة قائمة الموردين ومستويات أهميتهم.",
+   "مراجعة أدلة الفحص (الاستبيانات، تقارير SOC 2، شهادات امتثال PCI)."
+  ],
+  "risk": "Medium",
+  "urgency": "1–3 Months",
+  "risk_label": "متوسطة",
+  "urgency_label": "1–3 أشهر",
+  "owner": "المشتريات/إدارة مخاطر الموردين + رئيس أمن المعلومات",
+  "justification": "ضعف أمن المورد يصبح ضعفًا في أمن البنك."
+ },
+ {
+  "id": 36,
+  "domain": "vsc",
+  "domain_name": "مخاطر الموردين وسلسلة التوريد",
+  "domain_icon": "🤝",
+  "tldr": "البنود الأمنية في عقود الموردين",
+  "standards": [
+   {
+    "key": "PCI:12.8.2",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 12.8.2",
+    "control_title": "Requirement 12: Support Information Security with Organizational Policies and Programs",
+    "summary_own_words": "تتضمن الاتفاقيات المكتوبة مع مقدمي الخدمات إقرارهم بمسؤوليتهم عن أمن بيانات الحساب.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 12.8.2",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:12.8.5",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 12.8.5",
+    "control_title": "Requirement 12: Support Information Security with Organizational Policies and Programs",
+    "summary_own_words": "توجد سجلات توضح متطلبات PCI DSS التي يديرها كل مقدم خدمة، وتلك التي تديرها الجهة، والمشتركة بينهما.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 12.8.5",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "ISO:A.5.20",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.5.20",
+    "control_title": "Addressing information security within supplier agreements",
+    "summary_own_words": "يُتفق مع كل مورد على المتطلبات الأمنية بحسب طبيعة العلاقة.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.20",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "CSF:GV.SC-05",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF GV.SC-05",
+    "control_title": "GOVERN function, subcategory GV.SC-05",
+    "summary_own_words": "توضع متطلبات معالجة مخاطر الأمن السيبراني في سلاسل التوريد وتُرتب حسب الأولوية وتُدمج في العقود والاتفاقيات مع الموردين والأطراف الخارجية.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   }
+  ],
+  "audit_question": "هل تتضمن عقود الموردين متطلبات أمنية: حماية البيانات، ومهل الإخطار بالاختراق، وحق التدقيق، وتوزيع مسؤوليات PCI DSS؟",
+  "action_items": [
+   "اختيار عينة من 5 عقود لموردين حرجين.",
+   "التحقق من وجود مصفوفة مسؤوليات PCI DSS.",
+   "التحقق من بنود إعادة البيانات أو إتلافها عند انتهاء العقد."
+  ],
+  "risk": "Medium",
+  "urgency": "1–3 Months",
+  "risk_label": "متوسطة",
+  "urgency_label": "1–3 أشهر",
+  "owner": "المشتريات/إدارة مخاطر الموردين + الشؤون القانونية",
+  "justification": "ما لم يرد في العقد لا يستطيع البنك فرضه."
+ },
+ {
+  "id": 37,
+  "domain": "vsc",
+  "domain_name": "مخاطر الموردين وسلسلة التوريد",
+  "domain_icon": "🤝",
+  "tldr": "المراقبة المستمرة للموردين",
+  "standards": [
+   {
+    "key": "PCI:12.8.4",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 12.8.4",
+    "control_title": "Requirement 12: Support Information Security with Organizational Policies and Programs",
+    "summary_own_words": "يوجد برنامج لمراقبة وضع امتثال كل مقدم خدمة لمعيار PCI DSS مرة على الأقل كل 12 شهرًا.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 12.8.4",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "ISO:A.5.22",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.5.22",
+    "control_title": "Monitoring, review and change management of supplier services",
+    "summary_own_words": "تُراقب الممارسات الأمنية للموردين وتقديمهم للخدمة وتُراجع وتُقيَّم بانتظام، وتُدار التغييرات.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.22",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "CSF:GV.SC-07",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF GV.SC-07",
+    "control_title": "GOVERN function, subcategory GV.SC-07",
+    "summary_own_words": "تُفهم المخاطر التي يشكلها المورد ومنتجاته وخدماته والأطراف الخارجية الأخرى وتُسجَّل وتُرتب وتُقيَّم ويُستجاب لها وتُراقب طوال فترة العلاقة.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   }
+  ],
+  "audit_question": "هل يُراجع وضع أمن كل مورد وامتثاله لمعيار PCI DSS مرة على الأقل كل 12 شهرًا؟",
+  "action_items": [
+   "التحقق من سريان شهادات امتثال الموردين.",
+   "مراجعة سجلات إعادة التقييم.",
+   "التأكد من متابعة الملاحظات المكتشفة حتى إغلاقها."
+  ],
+  "risk": "Medium",
+  "urgency": "1–3 Months",
+  "risk_label": "متوسطة",
+  "urgency_label": "1–3 أشهر",
+  "owner": "المشتريات/إدارة مخاطر الموردين + رئيس أمن المعلومات",
+  "justification": "قد يتراجع أمن المورد بعد التعاقد، لذا يجب إعادة التحقق منه."
+ },
+ {
+  "id": 38,
+  "domain": "vsc",
+  "domain_name": "مخاطر الموردين وسلسلة التوريد",
+  "domain_icon": "🤝",
+  "tldr": "وصول الأطراف الخارجية عن بُعد",
+  "standards": [
+   {
+    "key": "PCI:8.2.7",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 8.2.7",
+    "control_title": "Requirement 8: Identify Users and Authenticate Access",
+    "summary_own_words": "تُفعَّل حسابات الوصول عن بُعد للأطراف الخارجية للمدة اللازمة فقط، وتُعطَّل عند عدم الاستخدام، وتُراقب لرصد أي نشاط غير متوقع.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 8.2.7",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "PCI:8.4.3",
+    "framework": "PCI DSS v4.0.1",
+    "control_id": "PCI DSS 8.4.3",
+    "control_title": "Requirement 8: Identify Users and Authenticate Access",
+    "summary_own_words": "تُفرض المصادقة متعددة العوامل على كل وصول عن بُعد من خارج شبكة الجهة يمكنه الوصول إلى بيئة البطاقات أو التأثير عليها.",
+    "official_wording": false,
+    "where": "PCI DSS v4.0.1 (June 2024), Requirement 8.4.3",
+    "url": "https://www.pcisecuritystandards.org/document_library/"
+   },
+   {
+    "key": "ISO:A.5.19",
+    "framework": "ISO/IEC 27001:2022",
+    "control_id": "ISO 27001 A.5.19",
+    "control_title": "Information security in supplier relationships",
+    "summary_own_words": "توجد عمليات لإدارة المخاطر الأمنية الناتجة عن استخدام منتجات الموردين وخدماتهم.",
+    "official_wording": false,
+    "where": "ISO/IEC 27001:2022, Annex A (Table A.1), control 5.19",
+    "url": "https://www.iso.org/standard/27001"
+   },
+   {
+    "key": "CSF:PR.AA-05",
+    "framework": "NIST CSF 2.0",
+    "control_id": "NIST CSF PR.AA-05",
+    "control_title": "PROTECT function, subcategory PR.AA-05",
+    "summary_own_words": "تُحدَّد أذونات وصلاحيات الوصول في سياسة وتُدار ويُلزَم بها وتُراجع، وتتضمن مبدأي الحد الأدنى من الصلاحيات والفصل بين المهام.",
+    "official_wording": false,
+    "where": "NIST CSWP 29 (Feb 2024), Appendix A: CSF Core",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+   }
+  ],
+  "audit_question": "هل تُفعَّل حسابات الوصول عن بُعد للموردين عند الحاجة فقط، وتُراقب أثناء الاستخدام، وتُحمى بالمصادقة متعددة العوامل، وتُعطَّل بعد ذلك؟",
+  "action_items": [
+   "حصر جميع حسابات الموردين.",
+   "البحث عن حسابات موردين مفعّلة بشكل دائم.",
+   "التحقق من مراقبة جلسات الموردين أو تسجيلها."
+  ],
+  "risk": "High",
+  "urgency": "Immediate",
+  "risk_label": "عالية",
+  "urgency_label": "فوري",
+  "owner": "فريق إدارة الهويات + المشتريات/إدارة مخاطر الموردين",
+  "justification": "وصول الموردين نقطة اختراق معروفة: فقد بدأ اختراق شركة Target عام 2013 ببيانات دخول شبكية سُرقت من مقاول التكييف والتبريد المتعاقد معها."
+ }
+]
